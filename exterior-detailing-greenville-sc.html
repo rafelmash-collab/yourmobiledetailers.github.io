@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Exterior%20Detailing%20in%20Greenville%2C%20SC">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">the Upstate's growing hub, from mountain-road weekends to daily commutes, detailed at home. From Liberty Bridge to Main Street, Greenville drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every exterior detailing includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Exterior Detailing in <span>Greenville</span>?</h2>
     <p class="body">Choosing mobile exterior detailing in Greenville means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Greenville home or office — whether that's near Falls Park on the Reedy, Liberty Bridge, or anywhere in between — with everything needed to complete the job on the spot. A safe, swirl-free shine, delivered to your driveway. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $99, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Exterior Detailing in <span>Greenville</span> — The Local Picture</h2>
+    <p class="body">Greenville is the Upstate's front porch: a Main Street people drive across the county to walk, Falls Park in the middle of downtown, and a workday that runs from Michelin's North American headquarters and Prisma Health campuses to the BMW plant in Greer. When we book a Exterior Detailing in Greenville, we plan around that spread, detailing downtown condos early and Five Forks family driveways before the Woodruff Road rush builds. It is a city that takes care of its places, and its cars tend to get the same treatment.</p>
+    <p class="body">Sitting in the Blue Ridge foothills, Greenville gets four real seasons: spring pollen that coats North Main porches yellow, humid summers, leaf-clogged fall drives toward Paris Mountain and the occasional winter ice event. Most cars here commute the I-85 and I-385 corridors or sit in plant and hospital lots all day, collecting brake dust and red-clay dust by the week. Paint protection and honest interior work matter more than shine alone, and that is how we plan every Greenville detail. The clay, especially, gets into everything, including the carpet backing.</p>
+    <p class="body">Cars parked under North Main and Augusta Road hardwoods wear sap and pollen a rinse will not touch. Our hand wash lifts it safely, then we clear the hard-water spots Greenville sprinkler systems leave on doors and glass.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Greenville</span></h2>
+    <p class="body">Our Greenville routes cover the neighborhoods below — and everywhere in between, across ZIP codes 29601, 29605, 29607, 29609, 29615, 29681:</p>
+    <ul class="checklist">
+          <li><b>Downtown & Falls Park</b> — 29601 heart of Main Street, the West End and Falls Park on the Reedy, condos and office garages</li>
+          <li><b>West End & Village of West Greenville</b> — 29601 and 29611 arts district of galleries, lofts and Fluor Field game-day traffic</li>
+          <li><b>North Main</b> — 29609 historic streets toward Paris Mountain, older homes under big hardwoods</li>
+          <li><b>Augusta Road</b> — 29605 established district locals call the 05, tree-lined streets and longtime family homes</li>
+          <li><b>Eastside & Woodruff Road</b> — 29607 and 29615 retail and office corridor carrying the metro's heaviest daily shopping traffic</li>
+          <li><b>Five Forks & Simpsonville</b> — 29681 fast-growing family suburbs along the Golden Strip, newer subdivisions and big garages</li>
+          <li><b>Travelers Rest & the Swamp Rabbit Trail</b> — 29690 small town north on the trail, mountain views and weekend cyclist and hiker traffic</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Greenville, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$99 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Exterior Detailing in <span>Greenville</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Exterior Detailing in Greenville">
+        <input type="hidden" name="service" value="Exterior Detailing">
+        <input type="hidden" name="area" value="Greenville">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>Will an exterior detail scratch my paint?</summary><p>No. We use a foam pre-soak, grit-guard buckets, and clean microfiber mitts to prevent swirls. It is far safer than automatic car washes.</p></details>
     <details class="faq"><summary>Do you offer Exterior Detailing in Greenville?</summary><p>Yes. We serve Greenville and surrounding neighborhoods near Falls Park on the Reedy and Liberty Bridge. We bring our own water and power to your location.</p></details>
     <details class="faq"><summary>How often should I get an exterior detail?</summary><p>Every 2 to 4 weeks keeps paint in great shape in the Greenville climate. Ask about our maintenance wash plans for a recurring schedule.</p></details>
+    <details class="faq"><summary>Do you cover all of Greenville, including Simpsonville and the Greer side?</summary><p>Yes — downtown, the West End, North Main, Augusta Road, the Eastside, Five Forks and Simpsonville, across ZIP codes 29601, 29605, 29607, 29609, 29615 and 29681. If you are out toward Travelers Rest or Taylors, send the address and we will confirm routing for you.</p></details>
+    <details class="faq"><summary>Can you detail my car at work near Pelham Road or downtown?</summary><p>That is a common Greenville booking. We work in office and hospital parking areas around Pelham Road, downtown and the Millennium campus with our own water and power, so your Exterior Detailing is done before the I-85 drive home.</p></details>
+    <details class="faq"><summary>What does the I-85 commute do to a car, and can a detail help?</summary><p>Greenville plant and office commuters rack up brake dust, bug strikes and red-clay road film between Greenville, Greer and Spartanburg. A Exterior Detailing with decontamination and a sealant makes that weekly grind wash off in minutes instead of setting into the paint.</p></details>
   </div>
 </section>
 

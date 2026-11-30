@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Express%20Detail%20in%20Sacramento%2C%20CA">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">California's capital — hot summers, valley dust, and commuters who value their time. From Old Sacramento Waterfront to Golden 1 Center, Sacramento drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every express detail includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Express Detail in <span>Sacramento</span>?</h2>
     <p class="body">Choosing mobile express detail in Sacramento means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Sacramento home or office — whether that's near California State Capitol, Old Sacramento Waterfront, or anywhere in between — with everything needed to complete the job on the spot. A fast refresh inside and out — under 90 minutes. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $99, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Express Detail in <span>Sacramento</span> — The Local Picture</h2>
+    <p class="body">Sacramento is California's capital, built on the flat valley floor where the American River meets the Sacramento River, and summer defines car care here: June through September afternoons routinely clear 100 degrees. When we book a Express Detail in Sacramento, we schedule around that heat, favouring morning driveways in East Sacramento and shaded garages in Land Park so interiors, leather and our crew are not baking at midday.</p>
+    <p class="body">Sacramento drivers split their miles between the Capitol commute downtown, Highway 50 toward Folsom, I-5 past Natomas and Highway 99 south, collecting valley dust, bug strikes and hard sun the whole way. The tree canopy helps parked cars in Midtown, but drops sap and leaves, and winter brings tule fog, so paint protection and a clean interior matter all year.</p>
+    <p class="body">An express detail is built for Sacramento state workers and parents: sixty to ninety minutes in your driveway before the heat peaks, while you work from home, and the commuter car looks handled again for the Highway 50 run tomorrow.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Sacramento</span></h2>
+    <p class="body">Our Sacramento routes cover the neighborhoods below — and everywhere in between, across ZIP codes 95814, 95816, 95819, 95818, 95831, 95835:</p>
+    <ul class="checklist">
+          <li><b>Downtown & Midtown</b> — the capitol grid of lettered and numbered streets, garages, victorians and busy curbside parking</li>
+          <li><b>East Sacramento & McKinley Park</b> — tree-lined 95819 streets and the fabulous forties, full of family cars and joggers</li>
+          <li><b>Land Park & Curtis Park</b> — established homes near william land park and the sacramento zoo in 95818</li>
+          <li><b>Pocket-Greenhaven</b> — river-bend suburb in 95831 along the sacramento river, quiet cul-de-sacs and levee walks</li>
+          <li><b>Natomas</b> — newer north sacramento subdivisions in 95835 near the airport and wide open fields</li>
+          <li><b>Arden-Arcade</b> — ranch homes and retail corridors northeast of downtown along watt and fair oaks</li>
+          <li><b>Tahoe Park & Oak Park</b> — bungalow streets near uc davis medical center and the broadway corridor in 95820</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Sacramento, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$99 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Express Detail in <span>Sacramento</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Express Detail in Sacramento">
+        <input type="hidden" name="service" value="Express Detail">
+        <input type="hidden" name="area" value="Sacramento">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>What is the difference between Express and Full Detail?</summary><p>Express is a 90-minute high-impact refresh. Full Detail is a 3–4 hour deep clean including shampoo extraction and sealant. Choose Express for maintenance, Full for transformation.</p></details>
     <details class="faq"><summary>Do you offer Express Detail in Sacramento?</summary><p>Yes. We serve Sacramento, including neighborhoods near California State Capitol and Old Sacramento Waterfront — often with same-week availability.</p></details>
     <details class="faq"><summary>Is the Express Detail good before selling my car?</summary><p>It helps for photos, but for maximum resale value we recommend the Full Detail or our Pre-Sale Detailing package.</p></details>
+    <details class="faq"><summary>Do you cover all of Sacramento, from Natomas to the Pocket?</summary><p>Yes, Downtown and Midtown, East Sacramento, Land Park, Pocket-Greenhaven, Natomas, Arden-Arcade and Tahoe Park, across ZIP codes 95814, 95816, 95819, 95818, 95831 and 95835. Send your address if you sit near the river or airport and we will confirm timing.</p></details>
+    <details class="faq"><summary>Is it safe to detail my car during a Sacramento heat wave?</summary><p>Yes, with timing. In summer we book Sacramento appointments early, work in shade where possible and keep chemicals off hot panels. Leather and vinyl especially benefit from morning work, and we will suggest an earlier slot when a 105-degree afternoon is forecast.</p></details>
+    <details class="faq"><summary>What does Central Valley sun do to a car in Sacramento?</summary><p>Relentless sun fades clear coat, dashboards and headlight lenses, while valley dust and Highway 50 strikes bond to hot paint. A sealant or coating, plus regular decontamination, keeps the finish from fading and makes washing easier.</p></details>
   </div>
 </section>
 

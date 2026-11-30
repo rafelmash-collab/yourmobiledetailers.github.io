@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Express%20Detail%20in%20Westchase%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Westchase District professionals — we detail in office parking lots all week. From Westchase District to Richmond Avenue corridor, Westchase drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every express detail includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Express Detail in <span>Westchase</span>?</h2>
     <p class="body">Choosing mobile express detail in Westchase means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Westchase home or office — whether that's near Westheimer at Beltway 8, Westchase District, or anywhere in between — with everything needed to complete the job on the spot. A fast refresh inside and out — under 90 minutes. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $99, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Express Detail in <span>Westchase</span> — The Local Picture</h2>
+    <p class="body">Westchase is Houston's corporate west side at work: more than 1,500 businesses and campuses for Phillips 66, BMC Software, Chevron and Jacobs around the Beltway 8 and Westheimer crossing, with thousands of commuters arriving before the sun is properly up. When we book a Express Detail in Westchase, we often do it where the car spends its day, in an office garage or apartment lot off Briarpark, Richmond or Wilcrest, so it is clean for the drive home.</p>
+    <p class="body">Behind the office towers, Westchase is also neighborhoods: 1960s Walnut Bend and Briargrove Park, Woodlake at Westheimer and Gessner, and the gated fairways of Royal Oaks Country Club, all zoned between Houston ISD and Alief ISD. Cars here live two lives, baking in open corporate lots all week, then doing family duty on weekends, and both lives leave the same film of tollway dust, sprinkler spots and Texas sun damage.</p>
+    <p class="body">An express detail is built for Westchase professionals: 60 to 90 minutes in the office garage or your apartment lot while you work, and the car is clean for the evening drive without a separate trip anywhere.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Westchase</span></h2>
+    <p class="body">Our Westchase routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77042, 77063, 77082, 77077, 77057:</p>
+    <ul class="checklist">
+          <li><b>Woodlake</b> — the 1969 friendswood development subdivision at westheimer and gessner, one of the district's first residential pockets</li>
+          <li><b>Walnut Bend</b> — 1960s homes on big, mature-tree lots north of westheimer between gessner and wilcrest in 77042</li>
+          <li><b>Briargrove Park</b> — larger, often remodeled homes near walnut bend with quick beltway, i-10 and galleria access</li>
+          <li><b>Lakeside Estates & Briar Meadow</b> — established single-family pockets mixed into the district's office and apartment landscape</li>
+          <li><b>Royal Oaks Country Club</b> — the guard-gated golf community of about 850 homes off westheimer, built from 1999 onward</li>
+          <li><b>Briarpark & Westheimer Corporate Corridor</b> — the campus blocks of phillips 66, bmc software and chevron along beltway 8 and westheimer</li>
+          <li><b>Meadowglen & Westpark Townhomes</b> — dense townhome and condo communities along meadowglen, westpark and richmond serving district professionals</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Westchase, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$99 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Express Detail in <span>Westchase</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Express Detail in Westchase">
+        <input type="hidden" name="service" value="Express Detail">
+        <input type="hidden" name="area" value="Westchase">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>What is the difference between Express and Full Detail?</summary><p>Express is a 90-minute high-impact refresh. Full Detail is a 3–4 hour deep clean including shampoo extraction and sealant. Choose Express for maintenance, Full for transformation.</p></details>
     <details class="faq"><summary>Do you offer Express Detail in Westchase?</summary><p>Yes. We serve Westchase, including neighborhoods near Westheimer at Beltway 8 and Westchase District — often with same-week availability.</p></details>
     <details class="faq"><summary>Is the Express Detail good before selling my car?</summary><p>It helps for photos, but for maximum resale value we recommend the Full Detail or our Pre-Sale Detailing package.</p></details>
+    <details class="faq"><summary>Can you detail my car at my office or apartment in Westchase?</summary><p>Yes, in many Westchase buildings we can. The district's office garages and apartment communities along Westheimer, Richmond and Briarpark are set up for this; just confirm your building's rules and visitor parking when you book, and we will handle the rest with our own water and power.</p></details>
+    <details class="faq"><summary>Do you cover the residential neighborhoods around Westchase, not just the office towers?</summary><p>Yes, we cover Woodlake, Walnut Bend, Briargrove Park, Lakeside Estates, Royal Oaks and the Meadowglen townhome communities across ZIP codes 77042, 77063, 77082, 77077 and 77057. Gated entries like Royal Oaks just need our name left at the guard house.</p></details>
+    <details class="faq"><summary>What does the Beltway 8 commute do to a car in Westchase?</summary><p>Beltway 8, Westheimer and the Westpark Tollway coat paint in brake dust and construction film, and unshaded office lots bake it in all day. A Express Detail with decontamination and sealant protection keeps a commuter car presentable with far less effort.</p></details>
   </div>
 </section>
 

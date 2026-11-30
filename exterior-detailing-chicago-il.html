@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Exterior%20Detailing%20in%20Chicago%2C%20IL">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">The Windy City — lake-effect snow, construction dust, and traffic grime, detailed where you park. From Navy Pier to Willis Tower, Chicago drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every exterior detailing includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Exterior Detailing in <span>Chicago</span>?</h2>
     <p class="body">Choosing mobile exterior detailing in Chicago means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Chicago home or office — whether that's near Millennium Park, Navy Pier, or anywhere in between — with everything needed to complete the job on the spot. A safe, swirl-free shine, delivered to your driveway. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $99, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Exterior Detailing in <span>Chicago</span> — The Local Picture</h2>
+    <p class="body">Chicago driving is expressway driving: the Kennedy, the Dan Ryan, the Eisenhower and DuSable Lake Shore Drive, with lake-effect snow in winter and heavy summer traffic to the lakefront. When we book a Exterior Detailing in Chicago, we ask where the car actually lives, a Loop garage, a Lincoln Park street or a Logan Square alley spot, because parking and salt exposure decide what the car really needs.</p>
+    <p class="body">Chicago winters are hard on cars in a specific way: road salt and brine from plowed arterials, slush tracked in at every stop, and freeze-thaw cycles that push grit into seams. Summers add Lake Michigan beach sand, Wrigley Field traffic and construction dust. Paint protection, honest salt removal and interiors dried properly are the whole game here, not show shine.</p>
+    <p class="body">Outside, Chicago cars wear grey film from the Dan Ryan and Eisenhower that a rinse will not shift. Our hand wash lifts it safely, cleans jambs and wheels, then deals with tar, construction dust and salt crust on lower panels.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Chicago</span></h2>
+    <p class="body">Our Chicago routes cover the neighborhoods below — and everywhere in between, across ZIP codes 60601, 60611, 60614, 60622, 60618, 60615:</p>
+    <ul class="checklist">
+          <li><b>The Loop & River North</b> — downtown towers, the chicago river and magnificent mile garages in 60601 and 60611</li>
+          <li><b>Lincoln Park & Lakeview</b> — tree-lined streets near lincoln park zoo and wrigley field in 60614</li>
+          <li><b>Logan Square & Avondale</b> — boulevard blocks and two-flats along the blue line in 60618 and 60647</li>
+          <li><b>Wicker Park & Bucktown</b> — arts and dining blocks around the 606 trail in 60622</li>
+          <li><b>Hyde Park</b> — university of chicago streets and museum of science and industry blocks in 60615</li>
+          <li><b>Pilsen & Bridgeport</b> — southwest side murals, galleries and family homes near the stevenson expressway</li>
+          <li><b>Rogers Park & Edgewater</b> — far north lakefront blocks near loyola university and the red line in 60660</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Chicago, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$99 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Exterior Detailing in <span>Chicago</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Exterior Detailing in Chicago">
+        <input type="hidden" name="service" value="Exterior Detailing">
+        <input type="hidden" name="area" value="Chicago">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>Will an exterior detail scratch my paint?</summary><p>No. We use a foam pre-soak, grit-guard buckets, and clean microfiber mitts to prevent swirls. It is far safer than automatic car washes.</p></details>
     <details class="faq"><summary>Do you offer Exterior Detailing in Chicago?</summary><p>Yes. We serve Chicago and surrounding neighborhoods near Millennium Park and Navy Pier. We bring our own water and power to your location.</p></details>
     <details class="faq"><summary>How often should I get an exterior detail?</summary><p>Every 2 to 4 weeks keeps paint in great shape in the Chicago climate. Ask about our maintenance wash plans for a recurring schedule.</p></details>
+    <details class="faq"><summary>Do you cover all of Chicago, including Hyde Park and Rogers Park?</summary><p>Yes, the Loop and River North, Lincoln Park, Logan Square, Wicker Park, Hyde Park, Pilsen and Rogers Park, across ZIP codes 60601, 60611, 60614, 60622, 60618 and 60615. For garage buildings, tell us the access rules and we will plan the visit.</p></details>
+    <details class="faq"><summary>Can you detail my car if I park in a downtown Chicago garage?</summary><p>In many buildings, yes. We work in Loop and River North garages where management allows it, and we carry our own water and power. Share the garage name and any permit rules when you book your Exterior Detailing and we will confirm before the day.</p></details>
+    <details class="faq"><summary>How often should I wash off road salt during a Chicago winter?</summary><p>Every couple of weeks during salting season, and soon after a big lake-effect storm. Salt from the Kennedy and Dan Ryan builds fastest in wheel wells and rocker panels, and salty slush dries into white stains on carpets if it sits.</p></details>
   </div>
 </section>
 
