@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Fleet%20Detailing%20in%20Portland%2C%20OR">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Rain, evergreens, and bike-lane grit — Portland cars stay cleaner when we come to you. From Washington Park to Pittock Mansion, Portland drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every fleet detailing includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Fleet Detailing in <span>Portland</span>?</h2>
     <p class="body">Choosing mobile fleet detailing in Portland means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Portland home or office — whether that's near Powell's City of Books, Washington Park, or anywhere in between — with everything needed to complete the job on the spot. Keep every vehicle in your fleet client-ready. Most appointments are booked within days, and you deal directly with the team doing the work. With custom quotes based on your fleet size, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Fleet Detailing in <span>Portland</span> — The Local Picture</h2>
+    <p class="body">Portland lives wet for much of the year: rain along the Willamette River, damp commutes on I-5 and the Banfield on I-84, and tree canopy that never really dries out between October and May. When we book a Fleet Detailing in Portland, we plan for moisture first, checking door seals, mats and cargo floors for the mildew smell that settles into cars parked outside through a long rainy season.</p>
+    <p class="body">Portland also has a real dry, pollen-heavy summer, when Willamette Valley grass pollen coats windshields and Forest Park trails leave boots, dogs and bikes muddy or dusty depending on the week. From Pearl District garages to Sellwood driveways, cars swing between algae in winter and pollen in June, so protection and interior drying matter more than shine.</p>
+    <p class="body">From shop vans in the southeast to contractor trucks crossing the St. Johns Bridge daily, we detail Portland work vehicles at your lot on a set schedule, with one simple monthly invoice.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Portland</span></h2>
+    <p class="body">Our Portland routes cover the neighborhoods below — and everywhere in between, across ZIP codes 97209, 97210, 97202, 97206, 97219, 97211:</p>
+    <ul class="checklist">
+          <li><b>Pearl District & Northwest</b> — downtown lofts and condos near the willamette river, tight garages and street parking</li>
+          <li><b>Irvington & Alameda</b> — historic northeast streets with big trees, wide lots and classic portland homes</li>
+          <li><b>Laurelhurst & Rose City Park</b> — leafy eastside blocks around laurelhurst park, full of family cars and dog walkers</li>
+          <li><b>Sellwood-Moreland</b> — southeast riverfront neighborhood with antique shops, bikes and weekend market traffic</li>
+          <li><b>St. Johns & Cathedral Park</b> — far north portland under the st. johns bridge, quiet streets and working trucks</li>
+          <li><b>Concordia & Alberta Arts</b> — northeast arts district blocks with murals, cafes and plenty of curbside parking</li>
+          <li><b>Multnomah Village & Southwest Hills</b> — hilly southwest streets near multnomah village, shaded by firs and maples year round</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Portland, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">Custom <small>quote based on fleet size</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Fleet Detailing in <span>Portland</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Fleet Detailing in Portland">
+        <input type="hidden" name="service" value="Fleet Detailing">
+        <input type="hidden" name="area" value="Portland">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>What size fleets do you service?</summary><p>From 3 vehicles to 50+. We build a custom plan around your fleet size, vehicle types, and how often each needs attention.</p></details>
     <details class="faq"><summary>Do you offer fleet detailing in Portland?</summary><p>Yes. We serve businesses across Portland, including commercial areas near Powell's City of Books and Washington Park. Call (323) 880-4067 for a fleet quote.</p></details>
     <details class="faq"><summary>Can you work around our operating hours?</summary><p>Yes. We schedule around your operations — early mornings, evenings, or weekends — to keep your vehicles on the road.</p></details>
+    <details class="faq"><summary>Do you cover all of Portland, including St. Johns and the Southwest Hills?</summary><p>Yes, Pearl District, Irvington, Laurelhurst, Sellwood-Moreland, St. Johns, Concordia and Multnomah Village, across ZIP codes 97209, 97210, 97202, 97206, 97219 and 97211. For downtown garage buildings, tell us the garage clearance and we will plan the setup around it.</p></details>
+    <details class="faq"><summary>My car smells musty after the rainy season in Portland — can a detail fix that?</summary><p>Usually, yes. Months of wet shoes, damp umbrellas and closed windows trap moisture in carpets and seat foam. A Fleet Detailing with extraction, steam and vent treatment dries out the source instead of masking it, and we will flag any leak or blocked drain we find.</p></details>
+    <details class="faq"><summary>What does all the rain and tree debris do to paint in Portland?</summary><p>Standing water under leaf and needle debris holds acidity against clear coat, and green algae film builds on north-facing panels and window seals. Regular washing, decontamination and a sealant or coating keep that film from etching and make winter grime rinse off far easier.</p></details>
   </div>
 </section>
 
