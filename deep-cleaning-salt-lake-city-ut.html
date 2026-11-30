@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Deep%20Cleaning%20in%20Salt%20Lake%20City%2C%20UT">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Mountain air, winter salt, and desert dust — Salt Lake cars need care in every season. From Great Salt Lake to Utah State Capitol, Salt Lake City drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every deep cleaning includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Deep Cleaning in <span>Salt Lake City</span>?</h2>
     <p class="body">Choosing mobile deep cleaning in Salt Lake City means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Salt Lake City home or office — whether that's near Temple Square, Great Salt Lake, or anywhere in between — with everything needed to complete the job on the spot. For neglected interiors that need everything. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $199, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Deep Cleaning in <span>Salt Lake City</span> — The Local Picture</h2>
+    <p class="body">Salt Lake City sits in a mountain bowl: the Wasatch rises straight east of town, the Great Salt Lake lies west, and daily life runs on I-15, I-80 and I-215 between downtown, the University of Utah and the airport. When we book a Deep Cleaning here, we plan for foothill driveways in the Avenues, garages in Sugar House and cars that come home from Big Cottonwood and Little Cottonwood canyons covered in real mountain dirt.</p>
+    <p class="body">Winter defines car care in Salt Lake City. Lake storms drop heavy snow, road salt coats every panel, and valley inversions trap dust and exhaust against paint for days while the canyons stay clear above. Summer brings the opposite problem: hot, dry sun, blowing lakebed dust and long trips south toward Moab. Paint, wheels and cabins here need washing and protection that can handle both salt season and dust season.</p>
+    <p class="body">Deep cleaning fits Salt Lake City vehicles after a full winter of salt and slush, or a summer of camping and road trips south. We take extra time to extract carpets, steam seams and detail corners that a normal wash never reaches.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Salt Lake City</span></h2>
+    <p class="body">Our Salt Lake City routes cover the neighborhoods below — and everywhere in between, across ZIP codes 84101, 84103, 84105, 84106, 84108, 84116:</p>
+    <ul class="checklist">
+          <li><b>Downtown</b> — high-rise condos and offices around Temple Square, City Creek Center and the Delta Center blocks</li>
+          <li><b>The Avenues</b> — historic grid streets on the foothills above downtown, with steep grades and wide valley views</li>
+          <li><b>Capitol Hill</b> — homes below the Utah State Capitol, looking over downtown and the Salt Lake Valley floor</li>
+          <li><b>Sugar House</b> — bungalows and newer apartments around Sugar House Park, shops and the old commercial center</li>
+          <li><b>Liberty Wells & 9th and 9th</b> — bungalow streets near Liberty Park, local shops and easy access toward downtown and the university</li>
+          <li><b>East Bench & Foothill</b> — foothill homes near the University of Utah, Hogle Zoo and the mouth of Emigration Canyon</li>
+          <li><b>Rose Park & Glendale</b> — west side streets across I-15 near the Jordan River, Fairpark and North Temple corridor</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Salt Lake City, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$199 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Deep Cleaning in <span>Salt Lake City</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Deep Cleaning in Salt Lake City">
+        <input type="hidden" name="service" value="Deep Cleaning">
+        <input type="hidden" name="area" value="Salt Lake City">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How bad is too bad to clean?</summary><p>Almost nothing is too far gone. We have restored flood-affected, smoke-damaged, and years-neglected interiors. Send photos and we will give you an honest assessment.</p></details>
     <details class="faq"><summary>Do you offer deep cleaning in Salt Lake City?</summary><p>Yes. We serve Salt Lake City mobile, from Temple Square to Great Salt Lake. Deep cleans typically take 4 to 6 hours.</p></details>
     <details class="faq"><summary>Will deep cleaning remove all odors?</summary><p>Our process neutralizes most odors completely. Severe cases may need a dedicated odor-removal pass, which we will quote up front.</p></details>
+    <details class="faq"><summary>Do you cover the foothills and the west side of Salt Lake City?</summary><p>Yes, the Avenues, Capitol Hill, Sugar House, East Bench, Liberty Wells, Rose Park and Glendale, across ZIP codes 84101, 84103, 84105, 84106, 84108 and 84116. Steep driveways are common here, so send your address and we will confirm access.</p></details>
+    <details class="faq"><summary>Can you clean off winter salt and inversion grime in Salt Lake City?</summary><p>Yes. Salt spray from I-15 and I-80 and the fine dust that settles during inversions cling to wheels, jambs and lower panels. A Deep Cleaning with a full wash and decontamination removes that film before it dulls paint or starts corrosion.</p></details>
+    <details class="faq"><summary>My SUV comes back filthy from the canyons — can you help?</summary><p>That is normal in Salt Lake City. Ski trips to Brighton, Solitude, Alta and Snowbird leave slush, salt and mud through the cabin and cargo area. We extract carpets, clean mats and wash the exterior so canyon weekends do not become permanent stains.</p></details>
   </div>
 </section>
 
