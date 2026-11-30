@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Deep%20Cleaning%20in%20Alexandria%2C%20VA">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Old Town charm and Potomac views — Alexandria's cars get white-glove care at home. From George Washington Masonic National Memorial to Torpedo Factory Art Center, Alexandria drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every deep cleaning includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Deep Cleaning in <span>Alexandria</span>?</h2>
     <p class="body">Choosing mobile deep cleaning in Alexandria means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Alexandria home or office — whether that's near Old Town Alexandria waterfront, George Washington Masonic National Memorial, or anywhere in between — with everything needed to complete the job on the spot. For neglected interiors that need everything. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $199, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Deep Cleaning in <span>Alexandria</span> — The Local Picture</h2>
+    <p class="body">Alexandria lives between history and a daily commute: brick streets in Old Town, and early trains from King Street, Braddock Road and Potomac Yard toward the Pentagon and downtown Washington. When we book a Deep Cleaning here, we plan around Metro times, tight Old Town parking, condo garages in Carlyle, and driveways in Del Ray and Rosemont where cars sit long enough to get dirty between trips across the Potomac River.</p>
+    <p class="body">Winter tells on cars in Alexandria fast. Road salt and brine from I-395, Duke Street and the George Washington Parkway coat lower panels, while spring pollen, river humidity and summer storms leave spots on shaded Seminary Hill streets. Dust from the Mount Vernon Trail and grit from Route 1 add to it, so paint, glass and cabins here need care built for daily commuters, not just weekend drivers.</p>
+    <p class="body">Deep cleaning suits Alexandria cars after humid summers, Old Town home projects or years of school and carpool duty. We take extra time to extract carpets, steam seams and detail corners that a normal wash never reaches properly.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Alexandria</span></h2>
+    <p class="body">Our Alexandria routes cover the neighborhoods below — and everywhere in between, across ZIP codes 22301, 22302, 22304, 22305, 22314:</p>
+    <ul class="checklist">
+          <li><b>Old Town</b> — historic brick homes and cobblestone streets along King Street down to the Potomac River waterfront</li>
+          <li><b>Del Ray</b> — bungalow streets around Mount Vernon Avenue with porches, small shops and a village main street feel</li>
+          <li><b>Rosemont</b> — older shaded homes west of King Street Metro, walkable toward the Braddock Road station area</li>
+          <li><b>Potomac Yard</b> — newer townhouses and condos along Route 1 beside the Potomac Yard Metro station and parks</li>
+          <li><b>Carlyle & Eisenhower Valley</b> — condos and offices around the USPTO campus, Eisenhower Avenue and the Carlyle district</li>
+          <li><b>Cameron Station & West End</b> — townhouse streets and garden apartments off Duke Street toward Landmark and Van Dorn Street</li>
+          <li><b>Seminary Hill & Beverley Hills</b> — leafy hillside homes near the Virginia Theological Seminary, Episcopal High School and Quaker Lane</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Alexandria, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$199 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Deep Cleaning in <span>Alexandria</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Deep Cleaning in Alexandria">
+        <input type="hidden" name="service" value="Deep Cleaning">
+        <input type="hidden" name="area" value="Alexandria">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How bad is too bad to clean?</summary><p>Almost nothing is too far gone. We have restored flood-affected, smoke-damaged, and years-neglected interiors. Send photos and we will give you an honest assessment.</p></details>
     <details class="faq"><summary>Do you offer deep cleaning in Alexandria?</summary><p>Yes. We serve Alexandria mobile, from Old Town Alexandria waterfront to George Washington Masonic National Memorial. Deep cleans typically take 4 to 6 hours.</p></details>
     <details class="faq"><summary>Will deep cleaning remove all odors?</summary><p>Our process neutralizes most odors completely. Severe cases may need a dedicated odor-removal pass, which we will quote up front.</p></details>
+    <details class="faq"><summary>Do you cover all of Alexandria, from Old Town to the West End?</summary><p>Yes, Old Town, Del Ray, Rosemont, Potomac Yard, Carlyle, Cameron Station, Seminary Hill and the West End, across ZIP codes 22301, 22302, 22304, 22305 and 22314. Send your street or building details and we will confirm driveway or garage access before booking.</p></details>
+    <details class="faq"><summary>Can you detail my car while I commute into Washington?</summary><p>Often, yes. Many Alexandria clients leave a car at home near a Metro station and ride the Blue or Yellow line into the city. We work in your driveway or garage during the day, so the car is clean when you get home.</p></details>
+    <details class="faq"><summary>What does winter salt do to cars in Alexandria?</summary><p>Salt and brine sprayed on I-395, Duke Street and the Parkway cling to wheels, door jambs and lower panels, and speed up rust. A Deep Cleaning with a full wash and decontamination removes that film and makes spring washing much easier.</p></details>
   </div>
 </section>
 
