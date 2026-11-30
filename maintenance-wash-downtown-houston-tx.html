@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Maintenance%20Wash%20in%20Downtown%20Houston%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">High-rise living downtown — we detail in parking garages too. From Discovery Green to Theater District, Downtown Houston drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every maintenance wash includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Maintenance Wash in <span>Downtown Houston</span>?</h2>
     <p class="body">Choosing mobile maintenance wash in Downtown Houston means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Downtown Houston home or office — whether that's near I-45 / I-10 / I-69 interchange, Discovery Green, or anywhere in between — with everything needed to complete the job on the spot. Keep that fresh-detail look on a schedule. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $79, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Maintenance Wash in <span>Downtown Houston</span> — The Local Picture</h2>
+    <p class="body">Downtown Houston packs 1.84 square miles inside the I-10, I-45 and I-69 ring: the Skyline District's office towers, the Theater District, Market Square and more than 75 public garages. Some 150,000 people work here, yet almost nobody has a driveway. When we book a Maintenance Wash in Downtown Houston, we meet the car where it lives: a condo tower garage in 77002, a 77010 space near Discovery Green, or an office level above the tunnel system, with our own water and power.</p>
+    <p class="body">Garage life is its own kind of dirt. Downtown Houston cars collect fine concrete dust level by level, freeway film from the ring of interstates, and, on the open lots near Daikin Park, hard sun and bird droppings. Residents of Market Square Tower, One Park Place and the Historic District lofts do not need a wash bay; they need the work done where the car already sits. That is how we operate here: scheduled around Astros and Rockets nights, coordinated with building management, and finished before you take the elevator down.</p>
+    <p class="body">Our Downtown Houston maintenance clients are mostly tower residents and office workers on two or four-week rhythms. We come to your garage on a standing schedule, so the car is simply clean every time you take the elevator down.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Downtown Houston</span></h2>
+    <p class="body">Our Downtown Houston routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77002, 77010, 77003, 77007:</p>
+    <ul class="checklist">
+          <li><b>Skyline District</b> — the office-tower core along louisiana and smith, texas's densest block of high-rise offices</li>
+          <li><b>Theater District</b> — seventeen blocks of venues, jones hall, the alley and wortham, plus older loft conversions</li>
+          <li><b>Historic District & Market Square</b> — the original 1836 townsite around market square park, low-rise brick and walkable nightlife</li>
+          <li><b>Ballpark District</b> — blocks around daikin park with lofts, restaurants and astros game-night crowds</li>
+          <li><b>Convention District & Discovery Green</b> — george r. brown, discovery green and the big hotels on the district's east side</li>
+          <li><b>Warehouse District</b> — north edge along buffalo bayou, adaptive-reuse lofts near the university of houston-downtown</li>
+          <li><b>Main Street Square & Shopping District</b> — the rail spine through the center, main street square fountains and tower residences</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Downtown Houston, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$79 <small>starting at, per visit</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Maintenance Wash in <span>Downtown Houston</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Maintenance Wash in Downtown Houston">
+        <input type="hidden" name="service" value="Maintenance Wash">
+        <input type="hidden" name="area" value="Downtown Houston">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How does the maintenance plan work?</summary><p>After an initial detail, we set a recurring schedule that fits your life. We come to the same spot, at the same cadence — you just enjoy a perpetually clean car.</p></details>
     <details class="faq"><summary>Do you offer maintenance washes in Downtown Houston?</summary><p>Yes. We run maintenance routes across Downtown Houston, including I-45 / I-10 / I-69 interchange and Discovery Green. Route customers get priority scheduling.</p></details>
     <details class="faq"><summary>Can I pause or change my schedule?</summary><p>Anytime. Life happens — just text or call (323) 880-4067 and we will adjust your plan with no fees.</p></details>
+    <details class="faq"><summary>My car is in a parking garage. Can you detail it there in Downtown Houston?</summary><p>Yes, that is most of our Downtown Houston work. We carry our own water and power and detail in condo, office and public garages across 77002 and 77010. Some buildings ask for a heads-up to management or a certificate on file; tell us the garage when you book and we will coordinate it.</p></details>
+    <details class="faq"><summary>Do game nights and events affect scheduling in Downtown Houston?</summary><p>They do. Astros nights at Daikin Park and Rockets nights at the Toyota Center fill nearby garages and spike traffic across the east side. We will steer your booking to a morning or a non-event day, or work in your building's reserved levels, where event crowds never reach.</p></details>
+    <details class="faq"><summary>Why does my garage-kept car still get so dirty in Downtown Houston?</summary><p>Garages trade sun for dust: concrete and brake dust settle on every panel level by level, and the freeway ring adds film on the drive in. A Maintenance Wash with decontamination and a sealant makes that dust rinse off instead of baking into the finish.</p></details>
   </div>
 </section>
 

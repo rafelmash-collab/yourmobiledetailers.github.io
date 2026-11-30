@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Full%20Interior%20Shampoo%20in%20Richmond%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Historic Fort Bend county seat — from downtown bungalows to new Richmond subdivisions. From Historic downtown Richmond to George Ranch area, Richmond drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every full interior shampoo includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Full Interior Shampoo in <span>Richmond</span>?</h2>
     <p class="body">Choosing mobile full interior shampoo in Richmond means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Richmond home or office — whether that's near US-59 Southwest Freeway, Historic downtown Richmond, or anywhere in between — with everything needed to complete the job on the spot. Hot-water extraction for the whole cabin. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $129, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Full Interior Shampoo in <span>Richmond</span> — The Local Picture</h2>
+    <p class="body">Richmond is where Fort Bend County began: settled in 1822 at a bend in the Brazos River, county seat since 1837, and now ringed by some of the fastest-growing master-planned communities in Texas. When we book a Full Interior Shampoo here, the route might start in historic streets near the courthouse in 77469 and finish the same afternoon in brand-new Aliana or Harvest Green driveways in 77407.</p>
+    <p class="body">Most Richmond addresses sit outside the small city limits in unincorporated Fort Bend County, split between Lamar Consolidated ISD and Fort Bend ISD. Commutes run on the Grand Parkway, the Westpark Tollway and US-59 toward the Energy Corridor, Sugar Land and the Medical Center, while Brazos bottomland moisture, farm and construction dust, and fierce sun shape what cars actually endure here every week.</p>
+    <p class="body">Village Farm events at Harvest Green, George Ranch visits and Lamar CISD sports leave mud and grass in Richmond carpets. Hot-water extraction pulls Brazos bottomland grit from the backing, and we dry everything thoroughly against the river humidity.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Richmond</span></h2>
+    <p class="body">Our Richmond routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77406, 77407, 77469, 77471:</p>
+    <ul class="checklist">
+          <li><b>Aliana</b> — large master-planned community near the Grand Parkway in 77407, zoned to Fort Bend ISD, still building out</li>
+          <li><b>Harvest Green</b> — Johnson Development agrihood on the Grand Parkway at West Airport, built around a working farm and lakes</li>
+          <li><b>Pecan Grove</b> — established golf-course community along the Brazos from 1978, built around Pecan Grove Plantation Country Club</li>
+          <li><b>Long Meadow Farms & Lakes of Bella Terra</b> — master-planned lakes and trails communities along the Westpark Tollway corridor in 77406</li>
+          <li><b>Grand Mission & Waterside Estates</b> — established and growing subdivisions east toward Sugar Land with lakes, parks and family homes</li>
+          <li><b>Historic Downtown & Morton Street</b> — the 1837 county-seat core in 77469 around the Fort Bend County Courthouse and historic storefronts</li>
+          <li><b>Veranda, Candela & Del Webb Sweetgrass</b> — newer 77469 and 77406 communities south toward the Brazos, including the 55-plus Sweetgrass off FM 762</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Richmond, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$129 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Full Interior Shampoo in <span>Richmond</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Full Interior Shampoo in Richmond">
+        <input type="hidden" name="service" value="Full Interior Shampoo">
+        <input type="hidden" name="area" value="Richmond">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How long does interior shampoo take to dry?</summary><p>Seats and carpets are usually dry to the touch within 2 to 4 hours. We extract maximum moisture and recommend cracking windows afterward when possible.</p></details>
     <details class="faq"><summary>Do you offer interior shampoo in Richmond?</summary><p>Yes. We serve Richmond mobile, including neighborhoods near US-59 Southwest Freeway and Historic downtown Richmond. We bring our own water, power, and extraction equipment.</p></details>
     <details class="faq"><summary>Will shampooing remove old stains?</summary><p>Most stains lift completely with hot-water extraction. Very old or set-in stains are significantly improved. We pre-treat spots for the best results.</p></details>
+    <details class="faq"><summary>Do you cover the master-planned communities outside Richmond city limits?</summary><p>Yes, that is most of our Richmond work: Aliana, Harvest Green, Pecan Grove, Long Meadow Farms, Grand Mission, Veranda and Candela, across 77406, 77407 and 77469. City limits and MUD boundaries do not affect booking; just send the address and gate details if any.</p></details>
+    <details class="faq"><summary>My home is new construction. Why is my car always dusty?</summary><p>Active building in Aliana, Harvest Green and Candela keeps fine dust in the air for months, and it settles on everything in Richmond driveways. A Full Interior Shampoo with proper decontamination removes it safely; dry-wiping that dust is exactly what swirls new paint.</p></details>
+    <details class="faq"><summary>What does the Brazos River area do to a car kept outside?</summary><p>Bottomland humidity, morning fog off the river and sprinkler water leave mineral spots and a damp film, especially in Pecan Grove and Veranda. Regular washing plus a sealant or ceramic coating keeps that moisture and farm dust from etching Richmond paint.</p></details>
   </div>
 </section>
 

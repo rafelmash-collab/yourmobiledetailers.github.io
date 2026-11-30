@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Maintenance%20Wash%20in%20Galena%20Park%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Ship-channel community with pride — Galena Park keeps its classics shining. From Galena Park school district area to Houston Ship Channel (nearby), Galena Park drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every maintenance wash includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Maintenance Wash in <span>Galena Park</span>?</h2>
     <p class="body">Choosing mobile maintenance wash in Galena Park means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Galena Park home or office — whether that's near I-10 / Clinton Drive, Galena Park school district area, or anywhere in between — with everything needed to complete the job on the spot. Keep that fresh-detail look on a schedule. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $79, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Maintenance Wash in <span>Galena Park</span> — The Local Picture</h2>
+    <p class="body">Galena Park is a small Ship Channel city with deep roots: founded as the settlement of Clinton, renamed for the Galena Signal Oil Company, and still home to the families who work the refineries, terminals and docks just south of Clinton Drive. When we book a Maintenance Wash here, we plan around Galena Park ISD mornings, Yellowjacket games and the shift rotations that govern when this whole town is awake, asleep or on the road.</p>
+    <p class="body">No suburb in Houston lives closer to industry than Galena Park: the channel is the southern border, the Washburn Tunnel runs under it to Pasadena, and I-10 and the 610 East Loop frame the daily commute. Cars here breathe what the plants and port trucks put in the air, so paint films over, glass hazes and interiors gather fine grey dust in a way that demands genuinely regular, thorough care.</p>
+    <p class="body">A standing maintenance wash is the smartest money in Galena Park: every two or four weeks we remove the channel film before it bonds hard, keeping paint, glass and wheels from sliding into the neglected state that costs far more to reverse later.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Galena Park</span></h2>
+    <p class="body">Our Galena Park routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77547, 77029, 77015, 77013, 77502:</p>
+    <ul class="checklist">
+          <li><b>Galena Manor</b> — the established subdivision of mid-century homes on modest lots, zoned to Galena Park Elementary and the middle school nearby</li>
+          <li><b>Galena Oaks</b> — quiet grid streets of single-story ranch houses, many owned by the same channel-industry families for generations</li>
+          <li><b>Galena Pines</b> — residential blocks where older pines shade compact yards and cars parked at the curb through every shift rotation</li>
+          <li><b>Galena Terrace</b> — close-knit streets near the schools, where Galena Park High School games and the Band of Gold set the weekend calendar</li>
+          <li><b>Castillian Village</b> — a distinct subdivision pocket with its own street pattern, family homes and quick access out to Clinton Drive</li>
+          <li><b>Clinton Drive Corridor</b> — the main arterial named for the town's original settlement, carrying port trucks between the terminals and the Loop</li>
+          <li><b>Keene Street & Baggett Community Center</b> — the civic blocks around the library branch on Keene Street, Galena Park City Park and the community center pools</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Galena Park, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$79 <small>starting at, per visit</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Maintenance Wash in <span>Galena Park</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Maintenance Wash in Galena Park">
+        <input type="hidden" name="service" value="Maintenance Wash">
+        <input type="hidden" name="area" value="Galena Park">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How does the maintenance plan work?</summary><p>After an initial detail, we set a recurring schedule that fits your life. We come to the same spot, at the same cadence — you just enjoy a perpetually clean car.</p></details>
     <details class="faq"><summary>Do you offer maintenance washes in Galena Park?</summary><p>Yes. We run maintenance routes across Galena Park, including I-10 / Clinton Drive and Galena Park school district area. Route customers get priority scheduling.</p></details>
     <details class="faq"><summary>Can I pause or change my schedule?</summary><p>Anytime. Life happens — just text or call (323) 880-4067 and we will adjust your plan with no fees.</p></details>
+    <details class="faq"><summary>Does living next to the Ship Channel really damage car paint in Galena Park?</summary><p>Honestly, more than almost anywhere else on the east side. Galena Park sits directly north of the Ship Channel, so soot, iron fallout and diesel film from Clinton Drive truck traffic bond to paint constantly. Weekly rinses help, but the real answer is regular decontamination plus a sealant or ceramic coating that keeps fallout from etching in.</p></details>
+    <details class="faq"><summary>Do you cover all of Galena Park, including the streets closest to the channel?</summary><p>Yes — Galena Manor, Galena Oaks, Galena Pines, Galena Terrace, Castillian Village and the Clinton Drive corridor, all within 77547, plus the Jacinto City and Pasadena edges nearby. The city is compact and our crews are already on the east side daily, so most streets are easy to schedule.</p></details>
+    <details class="faq"><summary>I work rotating shifts at a plant — can you detail while I am home resting?</summary><p>That is exactly who mobile detailing suits. Book a Maintenance Wash for your first morning off and we work in your driveway while you rest, no drive across town and no waiting room. Early and weekend slots around plant rotations are normal requests here, so tell us your schedule when you book.</p></details>
   </div>
 </section>
 
