@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Headlight%20Restoration%20in%20Worcester%2C%20MA">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">The Heart of the Commonwealth — Worcester's commuters get detailing without the trip to a shop. From Union Station to Elm Park, Worcester drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every headlight restoration includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Headlight Restoration in <span>Worcester</span>?</h2>
     <p class="body">Choosing mobile headlight restoration in Worcester means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Worcester home or office — whether that's near Worcester Art Museum, Union Station, or anywhere in between — with everything needed to complete the job on the spot. Restore cloudy headlights to crystal clarity. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $60, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Headlight Restoration in <span>Worcester</span> — The Local Picture</h2>
+    <p class="body">Worcester is a city of seven hills, nine colleges and some of the toughest winter driving in New England, averaging around 66 inches of snow a year. When we book a Headlight Restoration here, we plan around that reality: WPI and Clark students moving in and out, UMass Chan shifts changing at all hours, and driveways in Tatnuck or Burncoat that stay shaded and icy long after the main roads clear on I-290.</p>
+    <p class="body">From the restaurant row on Shrewsbury Street to the lakeside streets around Indian Lake, Worcester cars take a beating Boston drivers never see. Road salt and sand sprayed from December through March coat rocker panels and undercarriages, nor'easters bury cars curbside, and spring melt leaves grit in every seam. Add steep grades that grind brakes and splash slush up both sides, and paint and interiors here need seasonal care, not an occasional wash.</p>
+    <p class="body">Short winter days in Worcester mean commutes on I-290 in the dark both ways, and salt haze fogs lenses fast. We restore clarity and UV-seal the headlights in your driveway, a quick job that makes night drives noticeably safer.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Worcester</span></h2>
+    <p class="body">Our Worcester routes cover the neighborhoods below — and everywhere in between, across ZIP codes 01602, 01603, 01604, 01605, 01606, 01609:</p>
+    <ul class="checklist">
+          <li><b>Tatnuck & Newton Square</b> — quiet west side streets in 01602 near Worcester State, with triple-deckers giving way to single-family homes</li>
+          <li><b>Salisbury Street & Institute Park</b> — 01609 around WPI and Elm Park, grand historic houses mixed with student rentals and faculty homes</li>
+          <li><b>Shrewsbury Street & Grafton Hill</b> — the 01604 east side restaurant row and steep residential hills climbing up from the Canal District</li>
+          <li><b>Burncoat & Greendale</b> — 01605 and 01606 north side neighborhoods of capes and ranches near the UMass Chan medical campus</li>
+          <li><b>Indian Lake & Forest Grove</b> — lakeside streets in 01605 and 01606 where boats, docks and summer lake traffic share the driveways</li>
+          <li><b>Main South & College Hill</b> — 01610 around Clark University and the College of the Holy Cross, dense, diverse and full of student cars</li>
+          <li><b>Webster Square & Columbus Park</b> — 01603 south side shopping corridors and older neighborhoods rolling down toward the Auburn line</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Worcester, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$60 <small>starting at, per pair</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Headlight Restoration in <span>Worcester</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Headlight Restoration in Worcester">
+        <input type="hidden" name="service" value="Headlight Restoration">
+        <input type="hidden" name="area" value="Worcester">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How long does headlight restoration last?</summary><p>With our UV sealant, clarity typically lasts 1 to 2 years. Without sealant, haze returns in months — which is why sealing is always included.</p></details>
     <details class="faq"><summary>Do you offer headlight restoration in Worcester?</summary><p>Yes. We restore headlights mobile across Worcester, from Worcester Art Museum to Union Station. Most jobs take under an hour.</p></details>
     <details class="faq"><summary>Is restoration better than replacing headlights?</summary><p>For cloudy lenses, yes — restoration costs a fraction of replacement and restores both appearance and light output.</p></details>
+    <details class="faq"><summary>Do you cover all of Worcester, from Tatnuck to Grafton Hill?</summary><p>Yes — Tatnuck, Newton Square, Salisbury Street, Shrewsbury Street, Grafton Hill, Burncoat, Greendale, Indian Lake, Main South, College Hill and Webster Square, across ZIP codes 01602, 01603, 01604, 01605, 01606 and 01609. Steep or narrow driveways are normal here; tell us about yours when you book.</p></details>
+    <details class="faq"><summary>Can you detail my car in winter in Worcester?</summary><p>Yes, weather permitting. Winter is actually when Worcester cars need it most: salt and sand from I-290 and the Mass Pike eat clear coat and floor mats. We work in garages where possible and focus on salt removal, mat extraction and a protective sealant.</p></details>
+    <details class="faq"><summary>My street is one of the steep hills — is that a problem?</summary><p>Rarely. Worcester was built on seven hills, so grades in Grafton Hill, College Hill and the Salisbury Street area are part of the job. A reasonably level spot, a garage or a driveway apron is all we need, and we carry our own water and power.</p></details>
   </div>
 </section>
 

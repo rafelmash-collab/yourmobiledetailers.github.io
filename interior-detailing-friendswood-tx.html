@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Interior%20Detailing%20in%20Friendswood%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Quiet, tree-lined streets where a mobile detailer in the driveway is a welcome sight. From Friendswood Town Center area to Stevenson Park, Friendswood drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every interior detailing includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Interior Detailing in <span>Friendswood</span>?</h2>
     <p class="body">Choosing mobile interior detailing in Friendswood means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Friendswood home or office — whether that's near FM 518, Friendswood Town Center area, or anywhere in between — with everything needed to complete the job on the spot. A deep cabin reset, from carpets to headliner. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $149, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Interior Detailing in <span>Friendswood</span> — The Local Picture</h2>
+    <p class="body">Friendswood still feels like the small town Quaker settlers founded in the 1890s, even with about 41,000 residents spread across Galveston and Harris counties. When we book a Interior Detailing here, the day usually follows FM 518 and FM 528: school runs for Friendswood ISD and Clear Creek ISD, practices at Centennial Park, and commutes up FM 2351 and I-45 toward Clear Lake, the Medical Center and downtown Houston.</p>
+    <p class="body">One ZIP code, 77546, covers almost every street address in Friendswood, but the houses split into two worlds: shaded, established streets under live oaks and pines in Forest Bend and Heritage Park, and newer lake subdivisions in West Ranch and Sterling Creek. Clear Creek and Cowards Creek wind through town, Gulf humidity hangs all summer, and oak pollen and sprinkler water work on paint parked outside, so protection matters as much as shine.</p>
+    <p class="body">Third rows in Friendswood collect juice boxes, cleat dirt and melted crayons between Stevenson Park events and school pickups. We pull the mats, vacuum every seam, wipe down panels and detail all three rows, not just the front seats everyone sees first.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Friendswood</span></h2>
+    <p class="body">Our Friendswood routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77546, 77549, 77573, 77598, 77089:</p>
+    <ul class="checklist">
+          <li><b>West Ranch</b> — 766-acre master-planned community along FM 518 and FM 528 with lakes, trails and resort-style pools</li>
+          <li><b>Forest Bend & The Forest of Friendswood</b> — mature, tree-canopied streets with large lots and some of the city's priciest established homes</li>
+          <li><b>Heritage Park & Polly Ranch Estates</b> — older custom-home sections, including Polly Ranch homes near the private airpark and big oak lots</li>
+          <li><b>Friendswood Lakes & Eagle Lakes</b> — lakefront subdivisions where boats, fishing gear and weekend lake runs are part of everyday life</li>
+          <li><b>Autumn Creek & Sterling Creek</b> — newer family subdivisions, Sterling Creek gated, with young trees and busy school-run driveways</li>
+          <li><b>Sunmeadow & Forest Bend South</b> — established 1970s and 1980s streets on the Harris County side, zoned toward Clear Creek ISD</li>
+          <li><b>Downtown Friendswood & Stevenson Park area</b> — the historic Quaker-founded core along South Friendswood Drive, close to the library and farmers market</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Friendswood, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$149 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Interior Detailing in <span>Friendswood</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Interior Detailing in Friendswood">
+        <input type="hidden" name="service" value="Interior Detailing">
+        <input type="hidden" name="area" value="Friendswood">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How long does Interior Detailing take?</summary><p>Most interior details take 2 to 3 hours. Heavily soiled vehicles or third-row SUVs can take a little longer, and we will confirm timing when you book.</p></details>
     <details class="faq"><summary>Do you offer Interior Detailing in Friendswood?</summary><p>Yes. Our mobile unit serves Friendswood daily, from FM 518 to Friendswood Town Center area. We detail right in your driveway — no need to visit a shop.</p></details>
     <details class="faq"><summary>Can you remove stains from seats and carpets?</summary><p>Yes. Most food, drink, and everyday stains lift with our hot-water extraction process. Older set-in stains are significantly improved, and we always set honest expectations before we start.</p></details>
+    <details class="faq"><summary>Do you cover all of Friendswood, on both the Galveston and Harris County sides?</summary><p>Yes, across 77546 and the Friendswood edges in 77573, 77598 and 77089, from West Ranch and Friendswood Lakes to Forest Bend, Sunmeadow and Polly Ranch. School zoning changes by county side, but our driveway service does not: send the address and we will confirm the slot.</p></details>
+    <details class="faq"><summary>Can you detail my car while I am at work near NASA or in Clear Lake?</summary><p>Often, yes. Many Friendswood residents work around Johnson Space Center, Baybrook and Webster, about ten miles east via FM 528. Book a morning Interior Detailing, leave access instructions, and come home to a finished car instead of spending Saturday on it.</p></details>
+    <details class="faq"><summary>Why does my car get spots and a green film so fast in Friendswood?</summary><p>Sprinklers fed by hard water leave mineral etching, live oaks drop pollen and sap, and Clear Creek humidity keeps everything damp overnight. A Interior Detailing with decontamination and a sealant or ceramic coating makes that film release in a normal wash instead of bonding to the clear coat.</p></details>
   </div>
 </section>
 
