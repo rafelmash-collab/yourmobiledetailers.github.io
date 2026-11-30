@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Paint%20Correction%20in%20Crosby%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Small-town east of the San Jacinto — Crosby fairgrounds to FM 2100. From Crosby Fairgrounds to Lake Houston (nearby), Crosby drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every paint correction includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Paint Correction in <span>Crosby</span>?</h2>
     <p class="body">Choosing mobile paint correction in Crosby means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Crosby home or office — whether that's near FM 2100, Crosby Fairgrounds, or anywhere in between — with everything needed to complete the job on the spot. Erase swirls, haze, and oxidation for good. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $299, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Paint Correction in <span>Crosby</span> — The Local Picture</h2>
+    <p class="body">Crosby is northeast Harris County with a small-town pulse: Friday nights belong to Crosby High School, weekends belong to Lake Houston, and FM 2100 carries nearly everybody everywhere. When we book a Paint Correction here, we plan around Crosby ISD schedules, Newport golf traffic and the US 90 commute that sends half the town toward Houston, Channelview and the Ship Channel plants each morning.</p>
+    <p class="body">The landscape shapes the work in Crosby: the San Jacinto River bends along the west side, lake humidity hangs over Newport's fairways, and rural roads throw dust over everything parked outside. Between boat ramps, the Crosby Fair and Rodeo grounds, ball fields at Crosby Park and mud season at the off-road park, vehicles here earn their dirt honestly.</p>
+    <p class="body">Many Crosby trucks carry swirls from brush washes, scratches from mesquite and low branches on acreage drives, and etching from lake sprinkler water. We machine-polish in the garage, inspect under strong light and refine until the finish reads clean.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Crosby</span></h2>
+    <p class="body">Our Crosby routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77532, 77336, 77044, 77521:</p>
+    <ul class="checklist">
+          <li><b>Newport</b> — the flagship master plan on the San Jacinto River, golf course, country club, marina access and miles of shaded streets</li>
+          <li><b>Newport Grove</b> — new Taylor Morrison construction off FM 2100, fresh streets minutes from Lake Houston and the US 90 commute</li>
+          <li><b>Lake Shadows</b> — lake-adjacent homes with water access and a quieter, wooded feel on the Lake Houston side of the community</li>
+          <li><b>Barrett Station</b> — the historic settlement south of US 90, centered on the Riley Chambers Community Center, Magnolia Avenue and its riding arena</li>
+          <li><b>Crosby Town Center & Hare Road</b> — the older core around FM 2100, Crosby Park and the community center, where school and sports traffic converges daily</li>
+          <li><b>Sundance Cove & Sweetgrass Village</b> — newer growth subdivisions answering Crosby ISD expansion, young families and fresh construction along the corridor</li>
+          <li><b>San Jacinto River Acreage</b> — larger tracts and riverfront properties west of town, boats, trailers and trucks living outdoors year-round</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Crosby, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$299 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Paint Correction in <span>Crosby</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Paint Correction in Crosby">
+        <input type="hidden" name="service" value="Paint Correction">
+        <input type="hidden" name="area" value="Crosby">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>What is the difference between paint correction and waxing?</summary><p>Waxing hides imperfections temporarily. Paint correction permanently removes swirls and defects by leveling the clear coat with machine polishing.</p></details>
     <details class="faq"><summary>Do you offer paint correction in Crosby?</summary><p>Yes. We perform mobile paint correction across Crosby, from FM 2100 to Crosby Fairgrounds. The vehicle should be in a shaded area for the best results.</p></details>
     <details class="faq"><summary>Will paint correction remove deep scratches?</summary><p>It permanently removes swirls, haze, and light scratches. Deeper scratches are greatly minimized. We inspect the paint first and tell you honestly what to expect.</p></details>
+    <details class="faq"><summary>We boat on Lake Houston most weekends — what should we book after a lake season in Crosby?</summary><p>Gladly — boat and trailer days leave lake water spots on paint, damp carpet and mildew risk in the cabin. We rinse and decontaminate the exterior, extract the interior before odors set in, and pay attention to the load floor and seat foam where wet gear rides home from the Newport marina area.</p></details>
+    <details class="faq"><summary>Do you cover all of Crosby, including Barrett Station and the new subdivisions?</summary><p>Yes — Newport, Newport Grove, Lake Shadows, Barrett Station and the FM 2100 corridor, across 77532 and the Huffman, Summerwood and Baytown edges nearby. Golf carts, trailers and work trucks in the driveway are normal here; just leave us a workable space and a gate code if your street needs one.</p></details>
+    <details class="faq"><summary>Why does my truck always carry a layer of dust after driving FM 2100?</summary><p>That red-brown film is a mix of unpaved-shoulder dust, rodeo and off-road grit and freeway fallout from US 90. It bonds quickly in the humidity off the San Jacinto River, so a careful pre-rinse, hand wash and clay treatment matter more here than a quick spray-and-go wash.</p></details>
   </div>
 </section>
 
