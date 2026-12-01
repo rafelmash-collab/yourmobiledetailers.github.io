@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Your Mobile Detailers</title>
+<meta name="description" content="Privacy Policy for Your Mobile Detailers. How we collect, use and protect your information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#03070d;
+    --bg2:#07101b;
+    --card:#0a1420;
+    --card2:#0d1927;
+    --white:#f5f9ff;
+    --muted:#91a1b4;
+    --line:rgba(255,255,255,.09);
+    --gold:#FFC24B;
+    --gold2:#F59E0B;
+    --shadow:0 25px 80px rgba(0,0,0,.45);
+    --radius:24px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(circle at 80% 0%,rgba(20,120,255,.10),transparent 28%),
+      radial-gradient(circle at 10% 35%,rgba(0,100,255,.06),transparent 30%),
+      var(--bg);
+    color:var(--white);
+    font-family:Inter,Arial,sans-serif;
+    line-height:1.7;
+    overflow-x:hidden;
+  }
+  body:before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);
+    background-size:70px 70px;
+    mask-image:linear-gradient(to bottom,black,transparent 80%);
+    -webkit-mask-image:linear-gradient(to bottom,black,transparent 80%);
+    z-index:-1;
+  }
+  ::selection{background:var(--gold);color:#16100a}
+  a{color:var(--gold)}
+
+  /* ===== Header (matches homepage) ===== */
+  .site-header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(3,7,13,.9);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    width:min(1100px,92%);
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:14px 0;
+  }
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:var(--white);
+  }
+  .logo img{height:44px;width:auto;display:block}
+  .logo-text{
+    font-family:Manrope,sans-serif;
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:1px;
+    line-height:1.3;
+  }
+  .logo-text small{
+    display:block;
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:2.5px;
+    color:var(--gold);
+  }
+  .nav-call{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:9px 14px;
+    border:1px solid rgba(255,194,75,.55);
+    border-radius:9px;
+    background:linear-gradient(135deg,#FFC24B,#F59E0B);
+    color:#16100a;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+    box-shadow:0 4px 12px rgba(0,0,0,.20);
+    transition:.25s ease;
+  }
+  .nav-call:hover{
+    border-color:#FFC24B;
+    background:linear-gradient(135deg,#FFD97A,#FFC24B);
+    color:#16100a;
+    transform:translateY(-1px);
+  }
+
+  /* ===== Title block ===== */
+  .page-hero{
+    width:min(880px,92%);
+    margin:0 auto;
+    padding:64px 0 0;
+  }
+  .eyebrow{
+    font-family:Manrope,sans-serif;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family:Manrope,sans-serif;
+    font-size:44px;
+    font-weight:800;
+    line-height:1.15;
+    letter-spacing:-.5px;
+    color:var(--white);
+  }
+  .updated{
+    color:var(--muted);
+    font-size:15px;
+    margin-top:12px;
+  }
+  .gold-rule{
+    width:64px;
+    height:3px;
+    border-radius:2px;
+    background:linear-gradient(90deg,#FFC24B,#F59E0B);
+    margin-top:24px;
+  }
+
+  /* ===== Content card ===== */
+  .policy-card{
+    width:min(880px,92%);
+    margin:34px auto 72px;
+    background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:52px 56px;
+  }
+  .policy-card p{
+    color:#c9d6e8;
+    font-size:16.5px;
+    line-height:1.75;
+    margin-bottom:14px;
+  }
+  .policy-card h2{
+    font-family:Manrope,sans-serif;
+    font-size:22px;
+    font-weight:800;
+    color:var(--gold);
+    margin:42px 0 14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .policy-card h2:first-of-type{margin-top:30px}
+  .policy-card ul{
+    padding-left:22px;
+    margin-bottom:14px;
+  }
+  .policy-card li{
+    color:#c9d6e8;
+    font-size:16.5px;
+    line-height:1.75;
+    margin-bottom:8px;
+  }
+  .policy-card li::marker{color:var(--gold)}
+  .policy-card strong{color:var(--white)}
+  .policy-card a{text-decoration:none;border-bottom:1px solid rgba(255,194,75,.4)}
+  .policy-card a:hover{border-bottom-color:var(--gold)}
+
+  .contact-box{
+    background:var(--card2);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px 26px;
+    margin-top:6px;
+  }
+  .contact-box p{margin-bottom:0}
+
+  /* ===== Footer ===== */
+  .site-footer{
+    border-top:1px solid var(--line);
+    background:var(--bg2);
+    padding:40px 0 46px;
+    text-align:center;
+  }
+  .footer-inner{width:min(1100px,92%);margin:0 auto}
+  .footer-brand{
+    font-family:Manrope,sans-serif;
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:1px;
+    color:var(--white);
+  }
+  .footer-brand span{color:var(--gold)}
+  .footer-meta{
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.8;
+    margin-top:10px;
+  }
+  .footer-meta a{color:var(--gold);text-decoration:none}
+  .footer-links{margin-top:14px;font-size:14px}
+  .footer-links a{
+    color:var(--muted);
+    text-decoration:none;
+    margin:0 10px;
+    transition:.25s ease;
+  }
+  .footer-links a:hover{color:var(--gold)}
+  .footer-copy{
+    color:var(--muted);
+    font-size:13px;
+    margin-top:18px;
+  }
+
+  /* ===== Mobile ===== */
+  @media(max-width:640px){
+    .logo img{height:36px}
+    .logo-text{font-size:12px}
+    .logo-text small{font-size:8px;letter-spacing:2px}
+    .nav-call{padding:8px 10px;font-size:11px}
+    .page-hero{padding:44px 0 0}
+    h1{font-size:32px}
+    .policy-card{padding:32px 22px;margin-bottom:52px}
+    .policy-card h2{font-size:20px;margin-top:34px}
+    .policy-card p,.policy-card li{font-size:15.5px}
+    .contact-box{padding:18px 20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="https://yourmobiledetailers.com/">
+      <img src="images/logo.webp" alt="Your Mobile Detailers logo">
+      <div class="logo-text">
+        YOUR MOBILE DETAILERS
+        <small>WE BRING THE DETAIL TO YOU.</small>
+      </div>
+    </a>
+    <a class="nav-call" href="tel:+13238804067">(323) 880-4067</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="eyebrow">Your Mobile Detailers</div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 1, 2026</p>
+  <div class="gold-rule"></div>
+</div>
+
+<main class="policy-card">
+
+  <p>Your Mobile Detailers ("we", "us", "our") operates the website yourmobiledetailers.com and provides mobile car detailing and home services. This policy explains what information we collect, how we use it, and the choices you have.</p>
+
+  <h2>Information We Collect</h2>
+  <ul>
+    <li><strong>Contact details</strong> you give us: your name, phone number, and email address.</li>
+    <li><strong>Service details</strong>: your vehicle (year, make, model), your city and ZIP code, the service you are interested in, your preferred day and time, and anything you write in a message to us.</li>
+    <li><strong>Where we collect it</strong>: our website forms, our Facebook and Instagram lead forms and messages, phone calls, and text messages.</li>
+  </ul>
+
+  <h2>How We Use Your Information</h2>
+  <ul>
+    <li>To reply to your inquiry and give you a price quote.</li>
+    <li>To schedule, confirm, and complete your booking.</li>
+    <li>To send you messages about your appointment, including reminders and follow-ups.</li>
+    <li>To improve our services and advertising.</li>
+  </ul>
+
+  <h2>Facebook and Instagram Lead Ads</h2>
+  <p>When you submit a lead form on Facebook or Instagram, Meta shares the information you entered (such as your name, phone number, and email) with us so we can contact you about your request. That information is used only for the purposes described in this policy.</p>
+
+  <h2>Sharing Your Information</h2>
+  <p>We do <strong>not</strong> sell your personal information. We share it only when needed to serve you, for example:</p>
+  <ul>
+    <li>With the detailing technician or partner company assigned to your job, so they can reach you and complete the service.</li>
+    <li>With service providers that help us run our business, such as form and messaging tools.</li>
+    <li>When required by law.</li>
+  </ul>
+
+  <h2>How Long We Keep It</h2>
+  <p>We keep inquiry and booking information for as long as needed to provide our services and meet legal and accounting requirements. You may ask us to delete your information at any time.</p>
+
+  <h2>Your Choices</h2>
+  <ul>
+    <li>You can ask us what information we hold about you, ask us to correct it, or ask us to delete it.</li>
+    <li>You can opt out of marketing messages at any time by telling us or replying STOP to a text.</li>
+  </ul>
+
+  <h2>Contact Us</h2>
+  <div class="contact-box">
+    <p>Your Mobile Detailers<br>
+    5008 Hwy 90 Alt, Houston, TX 77021<br>
+    Phone: <a href="tel:+13238804067">(323) 880-4067</a><br>
+    Website: <a href="https://yourmobiledetailers.com/">yourmobiledetailers.com</a></p>
+  </div>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this policy from time to time. The current version will always be posted on this page with its updated date.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">YOUR MOBILE <span>DETAILERS</span></div>
+    <div class="footer-meta">
+      5008 Hwy 90 Alt, Houston, TX 77021<br>
+      Phone: <a href="tel:+13238804067">(323) 880-4067</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://yourmobiledetailers.com/">Home</a>
+      <a href="https://yourmobiledetailers.com/#quote">Get a Quote</a>
+      <a href="https://yourmobiledetailers.com/privacy-policy.html">Privacy Policy</a>
+    </div>
+    <div class="footer-copy">© 2026 Your Mobile Detailers. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
