@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Seat%20Shampoo%20in%20South%20Houston%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Independent spirit on the Gulf Freeway — South Houston does things its own way. From College Avenue corridor to South Houston High School area, South Houston drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every seat shampoo includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Seat Shampoo in <span>South Houston</span>?</h2>
     <p class="body">Choosing mobile seat shampoo in South Houston means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your South Houston home or office — whether that's near I-45 Gulf Freeway, College Avenue corridor, or anywhere in between — with everything needed to complete the job on the spot. Extraction-clean seats, front to back. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $50, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Seat Shampoo in <span>South Houston</span> — The Local Picture</h2>
+    <p class="body">South Houston is its own small city, incorporated in 1913 and completely surrounded by Houston and Pasadena, and it runs on a working rhythm: early shifts at the Ship Channel plants, school runs to South Houston High, and airport traffic from Hobby just minutes away. When we book a Seat Shampoo here, we plan around shift changes and school hours, working driveways off Spencer Highway and College Avenue while the house is quiet.</p>
+    <p class="body">Almost everything in South Houston sits in a single ZIP, 77587, on a compact grid of mid-century ranch homes and bungalows built from the 1940s through the 1970s. Cars here earn their keep: Gulf Freeway commutes, industrial fallout drifting from the petrochemical corridor, Gulf humidity that never fully leaves, and oak shade that drops sap and pollen. A Seat Shampoo in South Houston has to deal with all of that, not just surface dirt.</p>
+    <p class="body">Cloth seats in South Houston work vehicles absorb sweat, dust and spilled drinks through long Houston summers. We shampoo and extract them in the driveway, and they dry quickly in the afternoon heat off the Gulf Freeway.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>South Houston</span></h2>
+    <p class="body">Our South Houston routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77587, 77017, 77034, 77061, 77502, 77504:</p>
+    <ul class="checklist">
+          <li><b>South Houston Gardens</b> — late-1940s and 1950s single-family plat near the city core, ranch homes on in-town lots</li>
+          <li><b>South Houston Terrace</b> — established post-war streets of bungalows and ranch houses a few blocks behind Spencer Highway</li>
+          <li><b>Merilyn Place & Merilyn Plaza</b> — smaller companion plats of similar vintage, quiet blocks of long-owned family homes</li>
+          <li><b>Wofford Homesites</b> — one of the oldest recorded plats in the city, from South Houston's earliest building years</li>
+          <li><b>Pecan Terrace & Christa Country</b> — residential pockets on the city's edges where pickups and work trucks fill the driveways</li>
+          <li><b>Spencer Highway & College Avenue core</b> — the commercial spine around City Hall and the library branch, taquerias, shops and service businesses</li>
+          <li><b>The Old Galveston Road side</b> — blocks east and west of SH 3 that split the city's Pasadena ISD school feeder patterns</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in South Houston, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$50 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Seat Shampoo in <span>South Houston</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Seat Shampoo in South Houston">
+        <input type="hidden" name="service" value="Seat Shampoo">
+        <input type="hidden" name="area" value="South Houston">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How is this different from Full Interior Shampoo?</summary><p>Seat Shampoo focuses only on the seats — faster and more affordable. Full Interior Shampoo covers seats plus carpets, mats, and trunk.</p></details>
     <details class="faq"><summary>Do you offer seat shampoo in South Houston?</summary><p>Yes. We serve South Houston, including neighborhoods near I-45 Gulf Freeway and College Avenue corridor.</p></details>
     <details class="faq"><summary>Is it safe for leather seats?</summary><p>Yes. We use leather-safe chemistry and finish with conditioner to keep leather soft and protected.</p></details>
+    <details class="faq"><summary>Do you cover all of South Houston, or only part of the city?</summary><p>All of it. The whole city sits inside ZIP 77587, from South Houston Gardens and Wofford Homesites to the blocks near Spencer Highway and Old Galveston Road, and our routes continue into the adjoining 77017, 77034 and 77061 blocks and Pasadena's 77502 and 77504. If you can see Hobby Airport traffic overhead, you are in our territory.</p></details>
+    <details class="faq"><summary>My truck works at the plants and comes home covered in fallout. Can a detail fix that?</summary><p>Yes. Industrial fallout and rail dust from the Ship Channel corridor bond to paint and feel rough even after washing. A Seat Shampoo with iron removal and clay decontamination strips that contamination off, and a sealant or coating makes the next round of fallout far easier to wash away.</p></details>
+    <details class="faq"><summary>Can you detail at my home while I am on shift?</summary><p>Absolutely. Many South Houston customers work plant, airport and warehouse shifts and hand us the keys before they leave. We carry our own water and power, work in your driveway, and lock up when we finish, so the car is clean when your shift ends.</p></details>
   </div>
 </section>
 
