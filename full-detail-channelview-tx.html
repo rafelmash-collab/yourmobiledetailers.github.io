@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Full%20Detail%20in%20Channelview%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Along the ship channel — hardworking trucks that earn their detailing. From San Jacinto River to Channelview schools corridor, Channelview drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every full detail includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Full Detail in <span>Channelview</span>?</h2>
     <p class="body">Choosing mobile full detail in Channelview means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Channelview home or office — whether that's near I-10 East Freeway, San Jacinto River, or anywhere in between — with everything needed to complete the job on the spot. Our most popular inside-and-out transformation. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $179, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Full Detail in <span>Channelview</span> — The Local Picture</h2>
+    <p class="body">Channelview is an unincorporated community on the northeastern curve of the Houston Ship Channel, where the San Jacinto River meets Old River, fifteen miles east of downtown. The plants and Channelview ISD set the rhythm: the LyondellBasell complex alone covers some 4,000 acres, and Channelview High School anchors Sheldon Road. When we book a Full Detail here, we work around shifts in Sterling Green and river lots in Old River Terrace alike.</p>
+    <p class="body">Interstate 10 East and Beltway 8 cut through Channelview, with Sheldon Road, Wallisville Road and Market Street carrying plant and school traffic. Housing is a patchwork, 1950s to 1980s originals beside newer infill, often held by the same families for generations. Ship Channel fallout, river humidity and freeway grit settle on everything outside, so a Full Detail starts with decontamination and ends with real protection.</p>
+    <p class="body">A Channelview full detail usually means rescuing a truck or SUV from plant dust outside and family duty inside, school runs, shift lunches and river trips. We reset the cabin, decontaminate paint properly and protect it in your driveway.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Channelview</span></h2>
+    <p class="body">Our Channelview routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77530, 77015, 77049, 77547, 77029:</p>
+    <ul class="checklist">
+          <li><b>Sterling Green & Sterling Green South</b> — the largest established sections in 77530, 1970s to 2000s family homes on quiet interior streets</li>
+          <li><b>Sterling Forest</b> — older wooded subdivision near sterling green, with mature trees and long-term family owners</li>
+          <li><b>Old River Terrace</b> — eastern streets toward the san jacinto river and old river, with larger lots and river air</li>
+          <li><b>Forest River Estates & Rancho Verde</b> — newer and established pockets with some larger homes, toward the northern side near wallisville</li>
+          <li><b>Channelwood & Shadowglen</b> — central residential sections off sheldon road, close to channelview high school and isd campuses</li>
+          <li><b>San Jacinto River Estates & Old River Acres</b> — river-side homes on the far east, with big lots, boats and outdoor gear common</li>
+          <li><b>Lakeside Park Estates & Market Street corridor</b> — southern streets toward market street and the ship channel plants, closest to industrial employers</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Channelview, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$179 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Full Detail in <span>Channelview</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Full Detail in Channelview">
+        <input type="hidden" name="service" value="Full Detail">
+        <input type="hidden" name="area" value="Channelview">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How long does a Full Detail take?</summary><p>Most Full Details take 3 to 4 hours depending on vehicle size and condition. We bring our own water and power, so all we need is access to your vehicle.</p></details>
     <details class="faq"><summary>Do you offer Full Detail in Channelview?</summary><p>Yes. We bring the Full Detail to homes, offices, and apartments across Channelview, including neighborhoods near I-10 East Freeway and San Jacinto River. Book online or call (323) 880-4067.</p></details>
     <details class="faq"><summary>What is the difference between a Full Detail and a Premium Detail?</summary><p>The Full Detail covers a deep interior and exterior refresh. The Premium Detail adds paint decontamination, pet hair removal, stain treatment, and premium spray wax for the ultimate finish.</p></details>
+    <details class="faq"><summary>Do you cover all of Channelview, north and south of I-10?</summary><p>Yes, all of Channelview in 77530, north and south of Interstate 10, including Sterling Green, Sterling Forest, Old River Terrace, Channelwood, Shadowglen and San Jacinto River Estates, plus adjoining streets we serve in 77015, 77049, 77547 and 77029. Send your address and we will confirm.</p></details>
+    <details class="faq"><summary>Can you detail around plant shift and turnaround schedules?</summary><p>Yes. Many Channelview clients work at LyondellBasell, Chevron Phillips, Kinder Morgan terminals or contractor firms, often on rotating shifts and heavy overtime during turnarounds. Share your rotation and we will detail at home while you rest, with no need to move another vehicle.</p></details>
+    <details class="faq"><summary>What does living by the Ship Channel do to a car, and can a detail help?</summary><p>Industrial fallout, diesel soot from I-10 and Beltway 8 and humid river air bond to Channelview paint and leave it rough and dull faster than inland areas. A Full Detail with clay decontamination removes it safely, and a sealant slows the next round.</p></details>
   </div>
 </section>
 
