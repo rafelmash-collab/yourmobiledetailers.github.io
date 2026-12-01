@@ -3949,15 +3949,14 @@ s0.parentNode.insertBefore(s1,s0);
     if(cdS)cdS.textContent=pad(s%60);
   }
   tick();setInterval(tick,1000);
-  /* Show once per session, after 7 seconds; easy to dismiss */
+  /* Show on every page load, after 7 seconds; easy to dismiss */
   var ov=document.getElementById('ymdOfferPopup');
   if(!ov)return;
   function closeOffer(){ov.classList.remove('show');}
   var x=document.getElementById('ymdOfferX');if(x){x.addEventListener('click',closeOffer);}
   ov.addEventListener('click',function(ev){if(ev.target===ov){closeOffer();}});
   document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){closeOffer();}});
-  var seen=false;try{seen=!!sessionStorage.getItem('ymdOfferShown');}catch(e){}
-  if(!seen){setTimeout(function(){ov.classList.add('show');try{sessionStorage.setItem('ymdOfferShown','1');}catch(e){}},7000);}
+  setTimeout(function(){ov.classList.add('show');},7000);
 })();
 </script>
   <script>
