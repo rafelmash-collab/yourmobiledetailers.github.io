@@ -137,6 +137,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;color:#5b
 footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.grid2,.steps,.hubs{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
+<!--LF-CSS-START--><style>
+.leadform-card{max-width:780px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.leadform input,.leadform select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:15px;font-family:inherit}
+.leadform input::placeholder{color:var(--muted)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--blue2)}
+.leadform select option{color:#0a1420}
+.lf-btn{margin-top:16px;width:100%;justify-content:center;cursor:pointer;font-family:inherit;font-size:16px}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}}
+</style><!--LF-CSS-END-->
 </head>
 <body>
 <header class="topbar">
@@ -154,7 +164,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <div class="cta-row">
       <a class="btn btn-primary" href="tel:+13238804067">☎ Call (323) 880-4067</a>
       <a class="btn btn-wa" href="https://wa.me/13238804067?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20Seat%20Shampoo%20in%20Jacinto%20City%2C%20TX">WhatsApp Us</a>
-      <a class="btn btn-outline" href="https://yourmobiledetailers.com/#quote">Get a Free Quote →</a>
+      <a class="btn btn-outline" href="#book">Get a Free Quote →</a>
     </div>
     <div class="trust"><span><b>100%</b> mobile — we come to you</span><span><b>8 AM–4 PM</b> daily</span><span><b>5.0★</b> Google rated</span></div>
   </div>
@@ -168,6 +178,22 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <p class="body">Tight-knit east-side city — Jacinto City neighbors wave when we pull up. From Jacinto City Town Center to San Jacinto River, Jacinto City drivers choose mobile detailing because it fits real life: we detail while you work, run errands, or relax at home. Every seat shampoo includes a walk-around inspection with you at the end, so you see the results before we leave.</p>
     <h2 style="margin-top:26px">Why Choose Mobile Seat Shampoo in <span>Jacinto City</span>?</h2>
     <p class="body">Choosing mobile seat shampoo in Jacinto City means no driving across town, no waiting rooms, and no handing your keys to a stranger at a shop. We arrive at your Jacinto City home or office — whether that's near I-10 East Freeway, Jacinto City Town Center, or anywhere in between — with everything needed to complete the job on the spot. Extraction-clean seats, front to back. Most appointments are booked within days, and you deal directly with the team doing the work. Starting at $50, it's straightforward value with no hidden fees.</p>
+    <h2 style="margin-top:26px">Seat Shampoo in <span>Jacinto City</span> — The Local Picture</h2>
+    <p class="body">Jacinto City is a small incorporated city entirely surrounded by Houston: roughly a mile and a half of postwar blocks east of the 610 Loop, with its own city hall, police and library on Mercury Drive. When we book a Seat Shampoo here, we work around what drives the neighborhood: Galena Park ISD and Houston ISD school runs split by Market Street, and shift changes at the Ship Channel plants and Federal Road warehouses.</p>
+    <p class="body">Cars in Jacinto City live a particular east-side life: short hops down Holland Avenue and Market Street, long idles in I-10 traffic, and a steady drift of industrial fallout from the refineries and terminals south of the channel. Paint turns gritty, glass films over and interiors collect the dust of warehouse and plant work, so local vehicles need thorough, regular attention rather than the occasional rinse at a gas station wash.</p>
+    <p class="body">Work clothes carry plant dust and sweat into Jacinto City seats daily, and cloth upholstery shows it as dark tide lines on cushions. We shampoo and extract each seat in the driveway, lifting years of commuter grime in one session.</p>
+    <h2 style="margin-top:26px">Where We Work in <span>Jacinto City</span></h2>
+    <p class="body">Our Jacinto City routes cover the neighborhoods below — and everywhere in between, across ZIP codes 77029, 77547, 77015, 77013:</p>
+    <ul class="checklist">
+          <li><b>Jacinto Gardens</b> — platted postwar blocks inside the city limits, modest family homes on tight, walkable streets near the elementary school</li>
+          <li><b>Market Street Gardens</b> — homes along the Market Street spine that splits the school districts, with strip retail and daily errands close at hand</li>
+          <li><b>Meadowview & Meadowwoods</b> — quiet residential sections of single-story houses, mature trees and neighbors who have known each other for decades</li>
+          <li><b>Morrow Place</b> — compact platted streets where Houston addresses hide a separate small city with its own hall on Mercury Drive</li>
+          <li><b>Jacinto Oaks</b> — older neighborhood blocks toward the Cloverleaf side, working families and plenty of curbside parking along narrow lanes</li>
+          <li><b>Industrial Acres & Industrial City</b> — the eastern sections where houses sit closest to warehouses, truck yards and the Federal Road industrial corridor</li>
+          <li><b>Mercury Drive & City Hall Blocks</b> — the civic heart around the library branch, Smith Park and Wilke Park, where much of daily life happens on foot</li>
+    </ul>
+    <p class="body">Don't see your street? If you're in Jacinto City, we're already nearby — call (323) 880-4067 and we'll fit you into the next route day.</p>
   </div>
 </section>
 
@@ -180,7 +206,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <div class="price">$50 <small>starting at</small></div>
         <p class="body" style="font-size:14px">Final pricing may vary by vehicle size and condition. Call <a href="tel:+13238804067">(323) 880-4067</a> for an exact quote.</p>
         <div class="cta-row" style="margin:18px 0 0">
-          <a class="btn btn-primary" href="tel:+13238804067">Book Now</a>
+          <a class="btn btn-primary" href="#book">Book Now</a>
         </div>
       </div>
       <div class="card">
@@ -199,6 +225,28 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   </div>
 </section>
 
+<!--LF-FORM-START--><section class="block" id="book" style="padding-top:0">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Seat Shampoo in <span>Jacinto City</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST">
+        <input type="hidden" name="subject" value="New Lead - Seat Shampoo in Jacinto City">
+        <input type="hidden" name="service" value="Seat Shampoo">
+        <input type="hidden" name="area" value="Jacinto City">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+        </div>
+        <button type="submit" class="btn btn-primary lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
+
 <section class="block">
   <div class="container">
     <h2>How It <span>Works</span></h2>
@@ -216,6 +264,9 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <details class="faq"><summary>How is this different from Full Interior Shampoo?</summary><p>Seat Shampoo focuses only on the seats — faster and more affordable. Full Interior Shampoo covers seats plus carpets, mats, and trunk.</p></details>
     <details class="faq"><summary>Do you offer seat shampoo in Jacinto City?</summary><p>Yes. We serve Jacinto City, including neighborhoods near I-10 East Freeway and Jacinto City Town Center.</p></details>
     <details class="faq"><summary>Is it safe for leather seats?</summary><p>Yes. We use leather-safe chemistry and finish with conditioner to keep leather soft and protected.</p></details>
+    <details class="faq"><summary>Why does a grey film keep settling on my car in Jacinto City, even right after a wash?</summary><p>That grey film is industrial fallout and diesel soot drifting from the Ship Channel plants, Federal Road truck traffic and the I-10 corridor. It bonds to clear coat and feels gritty after washing. Regular hand washing, clay decontamination and a maintained sealant keep it from etching into the paint.</p></details>
+    <details class="faq"><summary>Can you really service every street in Jacinto City? It is such a small city.</summary><p>Easily. Jacinto City is compact, so our routes cover Jacinto Gardens, Market Street Gardens, Meadowview, Meadowwoods, Morrow Place and Jacinto Oaks in 77029 without a trip charge across town. Most driveways here are short, but we carry our own water and power, so a standard parking spot is enough.</p></details>
+    <details class="faq"><summary>I work plant shifts near the Ship Channel — can a Seat Shampoo fit around rotating hours?</summary><p>Yes, and shift schedules are exactly why mobile service works here. Book around your plant rotation and we detail in your driveway while you sleep or before your next shift, including early starts for Market Street and Federal Road corridor households that leave before dawn.</p></details>
   </div>
 </section>
 
