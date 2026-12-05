@@ -166,6 +166,10 @@ section{padding:74px 0}
 .lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:none;border-color:var(--gold)}
 .lead-form button{width:100%;background:var(--gold);color:var(--navy2);border:none;border-radius:6px;padding:15px;font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 .lead-form button:hover{background:var(--navy);color:#fff}
+.lead-form .addon-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.lead-form .addon-grid label{display:flex;align-items:center;gap:8px;font-family:'Barlow',sans-serif;font-size:14.5px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink);cursor:pointer}
+.lead-form .addon-grid input[type="checkbox"]{width:17px;height:17px;flex:none;padding:0;accent-color:var(--gold)}
+@media(max-width:560px){.lead-form .addon-grid{grid-template-columns:1fr}}
 .form-note{text-align:center;font-size:13.5px;color:var(--muted);margin-top:4px}
 /* TRUST STRIP */
 .trust{background:var(--navy);color:#fff;border-top:4px solid var(--gold)}
@@ -340,6 +344,23 @@ footer .f-phone:hover{color:var(--gold2)}
 <div><label>Vehicle</label><input type="text" name="vehicle" placeholder="Vehicle (year, make, model)"></div>
 <div><label>City / ZIP</label><input type="text" name="city" placeholder="City / ZIP"></div>
 <div><label>Preferred Day &amp; Time</label><input type="text" name="preferred_time" placeholder="Preferred day &amp; time"></div>
+<div><label>Package</label><select name="Package">
+<option value="">Select a package…</option>
+<option>Essential Detail — $179</option>
+<option>Premium Detail — $229 (Most Popular)</option>
+<option>Premium Plus — $279</option>
+<option>Ultimate Detail — $349</option>
+<option>Not sure — help me choose</option>
+</select></div>
+<div><label>Add-Ons (Optional)</label><div class="addon-grid">
+<label><input type="checkbox" name="Add-ons" value="Pet Hair Removal (from $30)"> Pet Hair Removal (from $30)</label>
+<label><input type="checkbox" name="Add-ons" value="Seat &amp; Carpet Shampoo (from $50)"> Seat &amp; Carpet Shampoo (from $50)</label>
+<label><input type="checkbox" name="Add-ons" value="Engine Bay Cleaning (from $40)"> Engine Bay Cleaning (from $40)</label>
+<label><input type="checkbox" name="Add-ons" value="Headlight Restoration (from $60)"> Headlight Restoration (from $60)</label>
+<label><input type="checkbox" name="Add-ons" value="Paint Decontamination (from $50)"> Paint Decontamination (from $50)</label>
+<label><input type="checkbox" name="Add-ons" value="Spray Wax &amp; Sealant (from $30)"> Spray Wax &amp; Sealant (from $30)</label>
+<label><input type="checkbox" name="Add-ons" value="Stain Treatment (from $40)"> Stain Treatment (from $40)</label>
+</div></div>
 <button type="submit">Book My Detail &rarr;</button>
 <p class="form-note">No payment now &mdash; we call or text to confirm your slot.</p>
 </form></div>
@@ -531,6 +552,23 @@ footer .f-phone:hover{color:var(--gold2)}
 <div><label>Vehicle</label><input type="text" name="vehicle" placeholder="Vehicle (year, make, model)"></div>
 <div><label>City / ZIP</label><input type="text" name="city" placeholder="City / ZIP"></div>
 <div><label>Preferred Day &amp; Time</label><input type="text" name="preferred_time" placeholder="Preferred day &amp; time"></div>
+<div><label>Package</label><select name="Package">
+<option value="">Select a package…</option>
+<option>Essential Detail — $179</option>
+<option>Premium Detail — $229 (Most Popular)</option>
+<option>Premium Plus — $279</option>
+<option>Ultimate Detail — $349</option>
+<option>Not sure — help me choose</option>
+</select></div>
+<div><label>Add-Ons (Optional)</label><div class="addon-grid">
+<label><input type="checkbox" name="Add-ons" value="Pet Hair Removal (from $30)"> Pet Hair Removal (from $30)</label>
+<label><input type="checkbox" name="Add-ons" value="Seat &amp; Carpet Shampoo (from $50)"> Seat &amp; Carpet Shampoo (from $50)</label>
+<label><input type="checkbox" name="Add-ons" value="Engine Bay Cleaning (from $40)"> Engine Bay Cleaning (from $40)</label>
+<label><input type="checkbox" name="Add-ons" value="Headlight Restoration (from $60)"> Headlight Restoration (from $60)</label>
+<label><input type="checkbox" name="Add-ons" value="Paint Decontamination (from $50)"> Paint Decontamination (from $50)</label>
+<label><input type="checkbox" name="Add-ons" value="Spray Wax &amp; Sealant (from $30)"> Spray Wax &amp; Sealant (from $30)</label>
+<label><input type="checkbox" name="Add-ons" value="Stain Treatment (from $40)"> Stain Treatment (from $40)</label>
+</div></div>
 <button type="submit">Book My Detail &rarr;</button>
 <p class="form-note">No payment now &mdash; we call or text to confirm your slot.</p>
 </form></div>
@@ -614,8 +652,8 @@ s0.parentNode.insertBefore(s1,s0);
 .ymd-offer-count strong{display:block;font-family:'Oswald',sans-serif;font-size:27px;font-weight:700;color:#0A1E3C;font-variant-numeric:tabular-nums;line-height:1}
 .ymd-offer-count span{display:block;font-size:9.5px;font-weight:700;letter-spacing:1.5px;color:#5b6b7b;margin-top:4px}
 .ymd-offer-modal form{display:flex;flex-direction:column;gap:10px}
-.ymd-offer-modal input{width:100%;box-sizing:border-box;background:#fbfcfe;border:1.5px solid #dfe5ec;border-radius:6px;color:#22303e;padding:12px 14px;font-size:15px;font-family:inherit}
-.ymd-offer-modal input:focus{outline:none;border-color:#F59E0B}
+.ymd-offer-modal input,.ymd-offer-modal select{width:100%;box-sizing:border-box;background:#fbfcfe;border:1.5px solid #dfe5ec;border-radius:6px;color:#22303e;padding:12px 14px;font-size:15px;font-family:inherit}
+.ymd-offer-modal input:focus,.ymd-offer-modal select:focus{outline:none;border-color:#F59E0B}
 .ymd-offer-modal form button{width:100%;background:#F59E0B;color:#061530;border:none;border-radius:6px;padding:15px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 .ymd-offer-modal form button:hover{background:#0A1E3C;color:#fff}
 .ymd-offer-note{text-align:center;color:#5b6b7b;font-size:13px;margin:12px 0 0}
@@ -660,7 +698,15 @@ s0.parentNode.insertBefore(s1,s0);
         <input type="tel" name="phone" placeholder="Phone Number *" required>
         <input type="text" name="vehicle" placeholder="Vehicle (year, make, model)">
         <input type="text" name="preferred_time" placeholder="Preferred day &amp; time">
-        <button type="submit">Book My Detail &rarr;</button>
+        <select name="Package">
+<option value="">Select a package…</option>
+<option>Essential Detail — $179</option>
+<option>Premium Detail — $229 (Most Popular)</option>
+<option>Premium Plus — $279</option>
+<option>Ultimate Detail — $349</option>
+<option>Not sure — help me choose</option>
+</select>
+<button type="submit">Book My Detail &rarr;</button>
       </form>
       <p class="ymd-offer-note">No payment now &mdash; we call or text to confirm your slot.</p>
       <p class="ymd-offer-call">Prefer to talk? <a href="tel:+13238804067">Call (323) 880-4067</a></p>
