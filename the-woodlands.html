@@ -36,7 +36,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0A1E3C;--navy2:#061530;--navy3:#123058;--gold:#F59E0B;--gold2:#FFC24B;--grey:#F2F4F7;--ink:#22303e;--muted:#5b6b7b;--line:#dfe5ec;--white:#fff}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -241,93 +240,45 @@ footer .f-phone:hover{color:var(--gold2)}
  .topbar .container{justify-content:center;text-align:center}
  section{padding:54px 0}
 }
-.legacy-dark {font-family:Inter,sans-serif; background:#050a12; color:#fff; line-height:1.7}
-.legacy-dark h1, .legacy-dark h2, .legacy-dark h3, .legacy-dark h4 {text-transform:none; letter-spacing:normal; font-family:inherit}
-.legacy-dark * {margin:0;padding:0;box-sizing:border-box}
-.legacy-dark a {color:inherit;text-decoration:none}
-.legacy-dark img {max-width:100%;display:block}
-.legacy-dark .container {width:min(1180px,92%);margin:auto}
-.legacy-dark .logo {display:flex;align-items:center}
-.legacy-dark .logo img {width:155px;height:auto}
-.legacy-dark .hero {min-height:760px;padding:150px 0 90px;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(5,10,18,.98) 0%,rgba(5,10,18,.78) 45%,rgba(5,10,18,.32) 100%),url("images/1.jpg") center/cover no-repeat}
-.legacy-dark .hero:after {content:"";position:absolute;width:600px;height:600px;right:-250px;bottom:-300px;background:rgba(25,143,255,.2);filter:blur(100px);border-radius:50%}
-.legacy-dark .hero-content {max-width:780px;position:relative;z-index:2}
-.legacy-dark .eyebrow {color:#55bcff;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
-.legacy-dark h1 {font-family:Manrope,sans-serif;font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-3px;margin-bottom:25px}
-.legacy-dark h1 span {color:#55bcff}
-.legacy-dark .hero p {max-width:680px;font-size:18px;color:#c5d0dc;margin-bottom:32px}
-.legacy-dark .buttons {display:flex;flex-wrap:wrap;gap:14px}
-.legacy-dark .btn {display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;font-weight:800;font-size:14px;transition:.3s}
-.legacy-dark .btn-primary {background:linear-gradient(135deg,#0877ed,#55bcff);color:#00111f;box-shadow:0 12px 35px rgba(22,136,255,.25)}
-.legacy-dark .btn-primary:hover {transform:translateY(-3px)}
-.legacy-dark .btn-secondary {border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05)}
-.legacy-dark .btn-secondary:hover {background:rgba(255,255,255,.09)}
-.legacy-dark section {padding:95px 0}
-.legacy-dark .section-head {max-width:750px;margin-bottom:48px}
-.legacy-dark .section-head .eyebrow {margin-bottom:10px}
-.legacy-dark h2 {font-family:Manrope,sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-2px;margin-bottom:18px}
-.legacy-dark .section-head p {color:#9eabb8;font-size:16px}
-.legacy-dark .intro-grid {display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.legacy-dark .intro-image {border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.08);box-shadow:0 25px 80px rgba(0,0,0,.35)}
-.legacy-dark .intro-image img {width:100%;aspect-ratio:4/3;object-fit:cover;transition:.5s}
-.legacy-dark .intro-image:hover img {transform:scale(1.04)}
-.legacy-dark .copy p {color:#aeb9c5;margin-bottom:18px}
-.legacy-dark .checks {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
-.legacy-dark .check {padding:14px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(255,255,255,.025);font-size:14px;color:#d9e2ea}
-.legacy-dark .check strong {color:#55bcff;margin-right:7px}
-.legacy-dark .dark-section {background:#07101b;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
-.legacy-dark .services-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.legacy-dark .service {padding:30px;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.08);transition:.35s}
-.legacy-dark .service:hover {transform:translateY(-7px);border-color:rgba(85,188,255,.35);box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.legacy-dark .service-number {font-size:12px;color:#55bcff;font-weight:800;letter-spacing:1px;margin-bottom:18px}
-.legacy-dark .service h3 {font-family:Manrope,sans-serif;font-size:21px;margin-bottom:10px}
-.legacy-dark .service p {color:#98a6b4;font-size:14px}
-.legacy-dark .packages {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.legacy-dark .package {padding:32px;border-radius:22px;border:1px solid rgba(255,255,255,.09);background:#08111c;position:relative}
-.legacy-dark .package.popular {border-color:rgba(85,188,255,.55);box-shadow:0 20px 60px rgba(20,125,230,.12)}
-.legacy-dark .badge {position:absolute;top:18px;right:18px;font-size:10px;font-weight:800;padding:6px 10px;border-radius:999px;background:#55bcff;color:#00111f}
-.legacy-dark .package h3 {font-size:22px;margin-bottom:8px}
-.legacy-dark .package p {color:#98a6b4;font-size:14px;margin-bottom:15px}
-.legacy-dark .price {font-family:Manrope,sans-serif;font-size:40px;font-weight:800;margin-bottom:18px}
-.legacy-dark .price small {font-size:13px;color:#8794a2;font-weight:500}
-.legacy-dark .package ul {list-style:none;color:#aeb9c5;font-size:14px}
-.legacy-dark .package li {padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05)}
-.legacy-dark .package li:last-child {border-bottom:0}
-.legacy-dark .addons {display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.legacy-dark .addon {padding:20px;border:1px solid rgba(255,255,255,.08);border-radius:16px;background:rgba(255,255,255,.025)}
-.legacy-dark .addon strong {display:block;font-size:15px;margin-bottom:5px}
-.legacy-dark .addon span {color:#55bcff;font-weight:800;font-size:13px}
-.legacy-dark .area-wrap {display:flex;flex-wrap:wrap;gap:12px}
-.legacy-dark .area {padding:12px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);color:#cbd5df;font-size:14px}
-.legacy-dark .faq {max-width:850px}
-.legacy-dark .faq-item {padding:24px 0;border-bottom:1px solid rgba(255,255,255,.08)}
-.legacy-dark .faq-item h3 {font-size:18px;margin-bottom:8px}
-.legacy-dark .faq-item p {color:#9eabb8;font-size:15px}
-.legacy-dark .cta {text-align:center;padding:110px 0;background:radial-gradient(circle at center,rgba(16,123,224,.15),transparent 55%),#050a12}
-.legacy-dark .cta p {max-width:650px;margin:0 auto 30px;color:#aeb9c5}
-.legacy-dark .float-call {position:fixed;right:22px;bottom:90px;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#0877ed,#55bcff);color:#00111f;z-index:900;box-shadow:0 12px 40px rgba(22,136,255,.4);font-size:22px;transition:.3s}
-.legacy-dark .float-call:hover {transform:scale(1.08)}
-.legacy-dark .reveal {opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}
-.legacy-dark .reveal.visible {opacity:1;transform:translateY(0)}
-@media(max-width:850px) {
-.legacy-dark h1, .legacy-dark h2, .legacy-dark h3, .legacy-dark h4 {text-transform:none; letter-spacing:normal; font-family:inherit}
-.legacy-dark .intro-grid, .legacy-dark .services-grid, .legacy-dark .packages {grid-template-columns:1fr}
-.legacy-dark .addons {grid-template-columns:1fr 1fr}
-.legacy-dark .hero {min-height:700px;background:linear-gradient(90deg,rgba(5,10,18,.94),rgba(5,10,18,.66)),url("images/1.jpg") center/cover no-repeat}
-.legacy-dark .checks {grid-template-columns:1fr}
-.legacy-dark h1 {letter-spacing:-2px}
-}
-@media(max-width:600px) {
-.legacy-dark h1, .legacy-dark h2, .legacy-dark h3, .legacy-dark h4 {text-transform:none; letter-spacing:normal; font-family:inherit}
-.legacy-dark section {padding:75px 0}
-.legacy-dark .logo img {width:135px}
-.legacy-dark .hero {padding-top:125px}
-.legacy-dark .hero p {font-size:16px}
-.legacy-dark .buttons {flex-direction:column}
-.legacy-dark .btn {width:100%}
-.legacy-dark .addons {grid-template-columns:1fr}
-.legacy-dark .float-call {width:54px;height:54px;right:25px;bottom:85px}
-}
+/*LF-CSS-START*/
+.leadform-card{max-width:820px;margin:0 auto;border-top:6px solid var(--gold)}
+.leadform{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.leadform input,.leadform select{width:100%;border:1.5px solid var(--line);border-radius:6px;padding:12px 13px;font:inherit;font-size:16px;background:#fbfcfe;color:var(--ink)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--gold)}
+.lf-btn{margin-top:4px;width:100%;justify-content:center;cursor:pointer}
+.leadform .lf-addons{margin-top:2px}
+.leadform .lf-addons-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--navy);font-family:'Oswald',sans-serif;margin-bottom:8px}
+.leadform .lf-addons-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.leadform .lf-addons-grid label{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.leadform .lf-addons-grid input[type="checkbox"]{width:17px;height:17px;flex:none;padding:0;accent-color:var(--gold)}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}.leadform .lf-addons-grid{grid-template-columns:1fr}}
+/*LF-CSS-END*/
+/* CITY/HS-V2 additions (tokens copied from v2/index.html + generated service pages) */
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px;box-shadow:0 8px 24px rgba(10,30,60,.06)}
+.content h2{font-size:clamp(25px,3.4vw,36px);margin-bottom:14px}
+.content h2 span{color:var(--gold)}
+p.body{color:var(--muted);max-width:820px;margin-bottom:16px;font-size:17px}
+.page-hero h1 span{color:var(--gold2)}
+.intro2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.intro2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(10,30,60,.10)}
+.intro2 h2{font-size:clamp(28px,3.6vw,38px);margin:10px 0 16px}
+.intro2 p{color:var(--muted);margin-bottom:14px}
+.svc-card .service-number{font-family:'Oswald',sans-serif;color:var(--gold);font-weight:700;letter-spacing:1px;font-size:13px}
+.pkg-grid.pkg3{grid-template-columns:repeat(3,1fr)}
+.check-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;max-width:860px;margin:0 auto}
+.addon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.addon-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 18px;box-shadow:0 8px 24px rgba(10,30,60,.06)}
+.addon-card strong{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.5px;font-size:16px;color:var(--navy);margin-bottom:4px}
+.addon-card span{color:var(--gold);font-weight:700}
+.gallery2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gallery2 img{width:100%;height:230px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.hs-photo{width:100%;height:380px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.faq-item a{color:var(--navy);font-weight:700;text-decoration:underline}
+.pkg-note{color:var(--muted);font-size:15px;margin-top:18px}
+.pkg-note a{color:var(--navy);font-weight:700;text-decoration:underline}
+@media(max-width:1020px){.pkg-grid.pkg3{grid-template-columns:repeat(2,1fr)}.addon-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.intro2{grid-template-columns:1fr}.check-cols{grid-template-columns:1fr}.addon-grid{grid-template-columns:1fr}.gallery2{grid-template-columns:1fr}.pkg-grid.pkg3{grid-template-columns:1fr}.hs-photo{height:240px}}
 </style>
 </head>
 <body>
@@ -341,78 +292,60 @@ footer .f-phone:hover{color:var(--gold2)}
 <nav class="navbar"><div class="container">
 <a class="nav-logo" href="https://yourmobiledetailers.com/"><img src="https://yourmobiledetailers.com/images/logo.webp" alt="Your Mobile Detailers"></a>
 <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
-<ul class="nav-links" id="navLinks"><li><a href="https://yourmobiledetailers.com/">Home</a></li><li><a href="https://yourmobiledetailers.com/services.html">Services</a></li><li><a href="https://yourmobiledetailers.com/pricing.html">Pricing</a></li><li><a href="https://yourmobiledetailers.com/areas.html">Areas We Serve</a></li><li><a href="https://yourmobiledetailers.com/about.html">About Us</a></li><li><a href="https://yourmobiledetailers.com/#reviews">Reviews</a></li><li><a href="https://yourmobiledetailers.com/contact.html">Contact</a></li><li><a class="nav-book" href="https://yourmobiledetailers.com/#book">Book Now</a></li></ul>
+<ul class="nav-links" id="navLinks"><li><a href="https://yourmobiledetailers.com/">Home</a></li><li><a href="https://yourmobiledetailers.com/services.html">Services</a></li><li><a href="https://yourmobiledetailers.com/pricing.html">Pricing</a></li><li><a href="https://yourmobiledetailers.com/areas.html">Areas We Serve</a></li><li><a href="https://yourmobiledetailers.com/about.html">About Us</a></li><li><a href="https://yourmobiledetailers.com/#reviews">Reviews</a></li><li><a href="https://yourmobiledetailers.com/contact.html">Contact</a></li><li><a class="nav-book" href="#book">Book Now</a></li></ul>
 </div></nav>
 <script>document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open');});</script>
-<div class="legacy-dark"><main>
-<section class="hero">
+<main>
+<div class="page-hero">
+  <img class="bg" src="images/1.jpg" alt="">
   <div class="container">
-    <div class="hero-content reveal">
-      <div class="eyebrow">The Woodlands, Texas • Mobile Service</div>
-      <h1>Premium Mobile Car Detailing <span>in The Woodlands</span></h1>
-      <p>Professional interior and exterior car detailing brought directly to your location. No waiting room. No unnecessary drive. <strong>We bring the detail to you.</strong></p>
-      <div class="buttons">
-        <a href="https://yourmobiledetailers.com/#book" class="btn btn-primary">Get a Free Quote</a>
-        <a href="tel:+13238804067" class="btn btn-secondary">Call (323) 880-4067</a>
-      </div>
+    <div class="sec-kicker">The Woodlands, Texas • Mobile Service</div>
+    <h1>Premium Mobile Car Detailing <span>in The Woodlands</span></h1>
+    <p>Professional interior and exterior car detailing brought directly to your location. No waiting room. No unnecessary drive. <strong>We bring the detail to you.</strong></p>
+    <div class="gold-rule"></div>
+    <div class="hero-ctas" style="margin-top:26px;justify-content:center">
+      <a href="#book" class="btn btn-gold">Get a Free Quote</a>
+      <a href="tel:+13238804067" class="btn btn-outline">Call (323) 880-4067</a>
     </div>
   </div>
-</section>
-
+</div>
 <section>
   <div class="container">
-    <div class="intro-grid">
-      <div class="intro-image reveal">
-        <img src="images/2.jpg" alt="Professional mobile car detailing service in The Woodlands Texas" loading="lazy">
-      </div>
-      <div class="copy reveal">
-        <div class="eyebrow">The Woodlands Mobile Detailing</div>
+    <div class="intro2">
+      <div><img src="images/2.jpg" alt="Professional mobile car detailing service in The Woodlands Texas" loading="lazy"></div>
+      <div>
+        <div class="sec-kicker">The Woodlands Mobile Detailing</div>
         <h2>Detailing that comes to you.</h2>
         <p>Your Mobile Detailers provides convenient mobile car detailing throughout The Woodlands and surrounding communities. Instead of taking time out of your day to visit a detailing shop, our mobile service is designed around your location.</p>
         <p>From routine interior and exterior cleaning to deeper vehicle refresh services and ceramic coating, we focus on giving every vehicle a clean, refreshed and professionally detailed finish.</p>
-        <div class="checks">
-          <div class="check"><strong>✓</strong> Mobile convenience</div>
-          <div class="check"><strong>✓</strong> Interior detailing</div>
-          <div class="check"><strong>✓</strong> Exterior detailing</div>
-          <div class="check"><strong>✓</strong> Premium finish</div>
-        </div>
+        <ul class="check-list">
+          <li>Mobile convenience</li>
+          <li>Interior detailing</li>
+          <li>Exterior detailing</li>
+          <li>Premium finish</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
-
-<section class="dark-section" id="services">
+<section class="band" id="services">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">Our Services</div>
-      <h2>Complete car care, brought to your location.</h2>
-      <p>Choose the service your vehicle needs and let us bring the detailing experience directly to you.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service reveal"><div class="service-number">01</div><h3>Interior Car Detailing</h3><p>Detailed interior cleaning focused on seats, carpets, surfaces, hard-to-reach areas and overall cabin freshness.</p></div>
-      <div class="service reveal"><div class="service-number">02</div><h3>Exterior Car Detailing</h3><p>Exterior hand washing, wheel and tire cleaning, glass cleaning and finishing for a cleaner, sharper appearance.</p></div>
-      <div class="service reveal"><div class="service-number">03</div><h3>Full Car Detailing</h3><p>A complete interior and exterior detail for customers looking for a deeper full-vehicle refresh.</p></div>
-      <div class="service reveal"><div class="service-number">04</div><h3>Premium Detail</h3><p>Deep interior cleaning, shampoo, stain treatment, pet hair removal, decontamination and premium finishing.</p></div>
-      <div class="service reveal"><div class="service-number">05</div><h3>Ceramic Coating</h3><p>Professional paint preparation, decontamination and ceramic coating for high gloss, hydrophobic protection and easier maintenance.</p></div>
-      <div class="service reveal"><div class="service-number">06</div><h3>Specialty Detailing</h3><p>Pet hair removal, seat and carpet shampoo, engine bay detail, headlight restoration, paint decontamination and more.</p></div>
+    <div class="sec-head"><div class="sec-kicker">Our Services</div><h2>Complete car care, brought to your location.</h2><div class="gold-rule"></div><p>Choose the service your vehicle needs and let us bring the detailing experience directly to you.</p></div>
+    <div class="cards3">
+      <div class="svc-card"><div class="bd"><div class="service-number">01</div><h3>Interior Car Detailing</h3><p class="tag">Detailed interior cleaning focused on seats, carpets, surfaces, hard-to-reach areas and overall cabin freshness.</p></div></div>
+      <div class="svc-card"><div class="bd"><div class="service-number">02</div><h3>Exterior Car Detailing</h3><p class="tag">Exterior hand washing, wheel and tire cleaning, glass cleaning and finishing for a cleaner, sharper appearance.</p></div></div>
+      <div class="svc-card"><div class="bd"><div class="service-number">03</div><h3>Full Car Detailing</h3><p class="tag">A complete interior and exterior detail for customers looking for a deeper full-vehicle refresh.</p></div></div>
+      <div class="svc-card"><div class="bd"><div class="service-number">04</div><h3>Premium Detail</h3><p class="tag">Deep interior cleaning, shampoo, stain treatment, pet hair removal, decontamination and premium finishing.</p></div></div>
+      <div class="svc-card"><div class="bd"><div class="service-number">05</div><h3>Ceramic Coating</h3><p class="tag">Professional paint preparation, decontamination and ceramic coating for high gloss, hydrophobic protection and easier maintenance.</p></div></div>
+      <div class="svc-card"><div class="bd"><div class="service-number">06</div><h3>Specialty Detailing</h3><p class="tag">Pet hair removal, seat and carpet shampoo, engine bay detail, headlight restoration, paint decontamination and more.</p></div></div>
     </div>
   </div>
 </section>
-
 <section id="packages">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">Detailing Packages</div>
-      <h2>Choose your level of detail.</h2>
-      <p>Straightforward starting prices. Final pricing may vary based on vehicle condition, size and requested service.</p>
-    </div>
-
-    <div class="packages">
-      <div class="package reveal">
-        <h3>Essential Detail</h3>
-        <p>Perfect for regular maintenance.</p>
-        <div class="price">$129<small> starting at</small></div>
-        <ul>
+    <div class="sec-head"><div class="sec-kicker">Detailing Packages</div><h2>Choose your level of detail.</h2><div class="gold-rule"></div><p>Straightforward starting prices. Final pricing may vary based on vehicle condition, size and requested service.</p></div>
+    <div class="pkg-grid pkg3">
+      <div class="pkg"><div class="pkg-head"><div class="pname">Essential Detail</div><div class="pval">$129</div><div class="pnote">starting at</div></div><div class="pkg-body"><p class="pdesc">Perfect for regular maintenance.</p><ul class="check-list">
           <li>Hand Wash & Dry</li>
           <li>Wheel & Tire Cleaning</li>
           <li>Tire Shine</li>
@@ -420,15 +353,8 @@ footer .f-phone:hover{color:var(--gold2)}
           <li>Interior Vacuum</li>
           <li>Dashboard & Console Wipe Down</li>
           <li>Door Jambs Cleaned</li>
-        </ul>
-      </div>
-
-      <div class="package popular reveal">
-        <div class="badge">MOST POPULAR</div>
-        <h3>Full Detail</h3>
-        <p>Our Most Popular Package ⭐</p>
-        <div class="price">$179<small> starting at</small></div>
-        <ul>
+        </ul></div></div>
+      <div class="pkg pop"><div class="pop-tag">MOST POPULAR</div><div class="pkg-head"><div class="pname">Full Detail</div><div class="pval">$179</div><div class="pnote">starting at</div></div><div class="pkg-body"><p class="pdesc">Our Most Popular Package ⭐</p><ul class="check-list">
           <li>Everything in Essential Detail</li>
           <li>Deep Interior Vacuum</li>
           <li>Dashboard & Trim Cleaning</li>
@@ -439,14 +365,8 @@ footer .f-phone:hover{color:var(--gold2)}
           <li>Wheel & Tire Deep Cleaning</li>
           <li>Tire Shine</li>
           <li>Spray Wax / Sealant</li>
-        </ul>
-      </div>
-
-      <div class="package reveal">
-        <h3>Premium Detail</h3>
-        <p>Deep clean for a fully refreshed vehicle.</p>
-        <div class="price">$229<small> starting at</small></div>
-        <ul>
+        </ul></div></div>
+      <div class="pkg"><div class="pkg-head"><div class="pname">Premium Detail</div><div class="pval">$229</div><div class="pnote">starting at</div></div><div class="pkg-body"><p class="pdesc">Deep clean for a fully refreshed vehicle.</p><ul class="check-list">
           <li>Everything in Full Detail</li>
           <li>Deep Interior Cleaning</li>
           <li>Seat & Carpet Shampoo</li>
@@ -456,117 +376,129 @@ footer .f-phone:hover{color:var(--gold2)}
           <li>Exterior Wash & Decontamination</li>
           <li>Premium Spray Wax</li>
           <li>Tire & Trim Dressing</li>
-        </ul>
-      </div>
+        </ul></div></div>
     </div>
-
-    <div class="section-head reveal" style="margin-top:55px;margin-bottom:20px;">
-      <div class="eyebrow">Paint Protection</div>
-      <h2 style="font-size:32px;">Ceramic Coating</h2>
-      <p>Starting at <strong style="color:#55bcff;">$399</strong>. Premium ceramic coating ranges from $399–$699+ depending on vehicle size and paint condition.</p>
+    <div class="sec-head" style="margin-top:64px"><div class="sec-kicker">Paint Protection</div><h2>Ceramic Coating</h2><div class="gold-rule"></div><p>Starting at <strong>$399</strong>. Premium ceramic coating ranges from $399–$699+ depending on vehicle size and paint condition.</p></div>
+    <div class="check-cols">
+      <ul class="check-list">
+        <li>Professional Paint Preparation</li>
+        <li>Paint Decontamination</li>
+        <li>Ceramic Coating Application</li>
+      </ul>
+      <ul class="check-list">
+        <li>High-Gloss Finish</li>
+        <li>Hydrophobic Protection</li>
+        <li>Easier Future Maintenance</li>
+      </ul>
     </div>
-    <div class="checks reveal">
-      <div class="check"><strong>✓</strong> Professional Paint Preparation</div>
-      <div class="check"><strong>✓</strong> Paint Decontamination</div>
-      <div class="check"><strong>✓</strong> Ceramic Coating Application</div>
-      <div class="check"><strong>✓</strong> High-Gloss Finish</div>
-      <div class="check"><strong>✓</strong> Hydrophobic Protection</div>
-      <div class="check"><strong>✓</strong> Easier Future Maintenance</div>
-    </div>
-
-    <div class="section-head reveal" style="margin-top:55px;margin-bottom:10px;">
-      <div class="eyebrow">Add-Ons</div>
-      <h2 style="font-size:32px;">Customize your detail.</h2>
-    </div>
-    <div class="addons">
-      <div class="addon reveal"><strong>Pet Hair Removal</strong><span>$30+</span></div>
-      <div class="addon reveal"><strong>Seat & Carpet Shampoo</strong><span>$50+</span></div>
-      <div class="addon reveal"><strong>Engine Bay Detail</strong><span>$40+</span></div>
-      <div class="addon reveal"><strong>Headlight Restoration</strong><span>$60+</span></div>
-      <div class="addon reveal"><strong>Paint Decontamination</strong><span>$50+</span></div>
-      <div class="addon reveal"><strong>Spray Wax / Sealant</strong><span>$30+</span></div>
-      <div class="addon reveal"><strong>Heavy Stain Treatment</strong><span>$40+</span></div>
+    <div class="sec-head" style="margin-top:64px"><div class="sec-kicker">Add-Ons</div><h2>Customize your detail.</h2><div class="gold-rule"></div></div>
+    <div class="addon-grid">
+      <div class="addon-card"><strong>Pet Hair Removal</strong><span>$30+</span></div>
+      <div class="addon-card"><strong>Seat & Carpet Shampoo</strong><span>$50+</span></div>
+      <div class="addon-card"><strong>Engine Bay Detail</strong><span>$40+</span></div>
+      <div class="addon-card"><strong>Headlight Restoration</strong><span>$60+</span></div>
+      <div class="addon-card"><strong>Paint Decontamination</strong><span>$50+</span></div>
+      <div class="addon-card"><strong>Spray Wax / Sealant</strong><span>$30+</span></div>
+      <div class="addon-card"><strong>Heavy Stain Treatment</strong><span>$40+</span></div>
     </div>
   </div>
 </section>
-
-<section class="dark-section">
+<section class="band">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">The Woodlands Service Area</div>
-      <h2>Serving The Woodlands and nearby communities.</h2>
-      <p>Our mobile detailing service is focused on The Woodlands and surrounding Greater Houston communities. Service availability can vary by location.</p>
-    </div>
-    <div class="area-wrap reveal">
-      <a href="index.html" class="area">Houston</a>
-      <a href="katy.html" class="area">Katy</a>
-      <a href="sugar-land.html" class="area">Sugar Land</a>
-      <a href="missouri-city.html" class="area">Missouri City</a>
-      <a href="pearland.html" class="area">Pearland</a>
-      <a href="cypress.html" class="area">Cypress</a>
-      <a href="spring.html" class="area">Spring</a>
-      <a href="the-woodlands.html" class="area">The Woodlands</a>
-      <a href="pasadena.html" class="area">Pasadena</a>
+    <div class="sec-head"><div class="sec-kicker">The Woodlands Service Area</div><h2>Serving The Woodlands and nearby communities.</h2><div class="gold-rule"></div><p>Our mobile detailing service is focused on The Woodlands and surrounding Greater Houston communities. Service availability can vary by location.</p></div>
+    <div class="chips center">
+      <a href="index.html" class="chip">Houston</a>
+      <a href="katy.html" class="chip">Katy</a>
+      <a href="sugar-land.html" class="chip">Sugar Land</a>
+      <a href="missouri-city.html" class="chip">Missouri City</a>
+      <a href="pearland.html" class="chip">Pearland</a>
+      <a href="cypress.html" class="chip">Cypress</a>
+      <a href="spring.html" class="chip">Spring</a>
+      <a href="the-woodlands.html" class="chip">The Woodlands</a>
+      <a href="pasadena.html" class="chip">Pasadena</a>
     </div>
   </div>
 </section>
-
 <section>
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">Why Mobile?</div>
-      <h2>Your time matters.</h2>
-      <p>Traditional detailing can mean driving across town, dropping off your vehicle and waiting. Mobile detailing changes the experience.</p>
-    </div>
-    <div class="intro-grid">
-      <div class="copy reveal">
+    <div class="sec-head"><div class="sec-kicker">Why Mobile?</div><h2>Your time matters.</h2><div class="gold-rule"></div><p>Traditional detailing can mean driving across town, dropping off your vehicle and waiting. Mobile detailing changes the experience.</p></div>
+    <div class="intro2">
+      <div>
         <p>Your Mobile Detailers is built around convenience. Whether your vehicle is at home, at work or another suitable location within our service area, we bring the detailing service to you.</p>
         <p>The goal is simple: make professional vehicle care easier without compromising the attention your vehicle deserves.</p>
-        <div class="buttons"><a href="https://yourmobiledetailers.com/#book" class="btn btn-primary">Request Your Quote</a></div>
+        <div class="hero-ctas"><a href="#book" class="btn btn-gold">Request Your Quote</a></div>
       </div>
-      <div class="intro-image reveal"><img src="images/5.jpg" alt="Premium vehicle detailing finish in The Woodlands" loading="lazy"></div>
+      <div><img src="images/5.jpg" alt="Premium vehicle detailing finish in The Woodlands" loading="lazy"></div>
     </div>
   </div>
 </section>
-
-<section class="dark-section">
+<section class="band">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">The Woodlands Detailing FAQ</div>
-      <h2>Frequently asked questions.</h2>
-    </div>
+    <div class="sec-head"><div class="sec-kicker">The Woodlands Detailing FAQ</div><h2>Frequently asked questions.</h2><div class="gold-rule"></div></div>
     <div class="faq">
-      <div class="faq-item reveal"><h3>Do you offer mobile car detailing in The Woodlands?</h3><p>Yes. Your Mobile Detailers provides mobile car detailing services in The Woodlands and selected surrounding communities.</p></div>
-      <div class="faq-item reveal"><h3>What types of vehicles do you detail?</h3><p>We service common vehicle types including sedans, coupes, SUVs, trucks and larger vehicles. Pricing can vary by vehicle size and condition.</p></div>
-      <div class="faq-item reveal"><h3>How much does mobile car detailing cost in The Woodlands?</h3><p>Our Essential Detail starts at $129, Full Detail starts at $179, and Premium Detail starts at $229. Exact pricing can vary based on vehicle size, condition and requested service.</p></div>
-      <div class="faq-item reveal"><h3>What is included in the Essential Detail?</h3><p>The Essential Detail includes hand wash and dry, wheel and tire cleaning, tire shine, exterior glass cleaning, interior vacuum, dashboard and console wipe down, and door jamb cleaning.</p></div>
-      <div class="faq-item reveal"><h3>Do you offer ceramic coating?</h3><p>Yes. Ceramic Coating starts at $399. Premium ceramic coating is generally $399–$699+ depending on vehicle size and paint condition.</p></div>
-      <div class="faq-item reveal"><h3>Do you offer add-on services?</h3><p>Yes. Add-ons include pet hair removal, seat and carpet shampoo, engine bay detail, headlight restoration, paint decontamination, spray wax or sealant, and heavy stain treatment.</p></div>
-      <div class="faq-item reveal"><h3>How do I get a quote?</h3><p>Submit the quote request below or call <a href="tel:+13238804067" style="color:#55bcff;">(323) 880-4067</a>. We'll use your vehicle and service information to determine the appropriate pricing.</p></div>
+      <div class="faq-item"><h3>Do you offer mobile car detailing in The Woodlands?</h3><p>Yes. Your Mobile Detailers provides mobile car detailing services in The Woodlands and selected surrounding communities.</p></div>
+      <div class="faq-item"><h3>What types of vehicles do you detail?</h3><p>We service common vehicle types including sedans, coupes, SUVs, trucks and larger vehicles. Pricing can vary by vehicle size and condition.</p></div>
+      <div class="faq-item"><h3>How much does mobile car detailing cost in The Woodlands?</h3><p>Our Essential Detail starts at $129, Full Detail starts at $179, and Premium Detail starts at $229. Exact pricing can vary based on vehicle size, condition and requested service.</p></div>
+      <div class="faq-item"><h3>What is included in the Essential Detail?</h3><p>The Essential Detail includes hand wash and dry, wheel and tire cleaning, tire shine, exterior glass cleaning, interior vacuum, dashboard and console wipe down, and door jamb cleaning.</p></div>
+      <div class="faq-item"><h3>Do you offer ceramic coating?</h3><p>Yes. Ceramic Coating starts at $399. Premium ceramic coating is generally $399–$699+ depending on vehicle size and paint condition.</p></div>
+      <div class="faq-item"><h3>Do you offer add-on services?</h3><p>Yes. Add-ons include pet hair removal, seat and carpet shampoo, engine bay detail, headlight restoration, paint decontamination, spray wax or sealant, and heavy stain treatment.</p></div>
+      <div class="faq-item"><h3>How do I get a quote?</h3><p>Submit the quote request below or call <a href="tel:+13238804067">(323) 880-4067</a>. We'll use your vehicle and service information to determine the appropriate pricing.</p></div>
     </div>
   </div>
 </section>
-
-<section class="cta" id="quote">
-  <div class="container reveal">
-    <div class="eyebrow">Ready to Detail?</div>
+<section class="cta-band" id="quote">
+  <div class="container">
+    <div class="sec-kicker">Ready to Detail?</div>
     <h2>Bring your vehicle back to its best.</h2>
     <p>Request a quote for mobile car detailing in The Woodlands and surrounding service areas.</p>
-    <div class="buttons" style="justify-content:center;">
-      <a href="https://yourmobiledetailers.com/#book" class="btn btn-primary">Get a Free Quote</a>
-      <a href="tel:+13238804067" class="btn btn-secondary">Call (323) 880-4067</a>
+    <div class="row">
+      <a href="#book" class="btn btn-gold">Get a Free Quote</a>
+      <a href="tel:+13238804067" class="btn btn-outline">Call (323) 880-4067</a>
     </div>
   </div>
 </section>
-</main></div>
-<script>
-const observer = new IntersectionObserver((entries)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){entry.target.classList.add("visible");}
-  });
-},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-</script>
+</main>
+<!--LF-FORM-START--><section class="content" id="book" style="padding-top:56px">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your Detail in <span>The Woodlands</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST" onsubmit="submitLeadForm(event)">
+        <input type="hidden" name="subject" value="New Lead - The Woodlands Hub">
+        <input type="hidden" name="service" value="Mobile Car Detailing">
+        <input type="hidden" name="area" value="The Woodlands">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+          <select name="Package">
+            <option value="">Select a package…</option>
+            <option>Essential Detail — $179</option>
+            <option>Premium Detail — $229 (Most Popular)</option>
+            <option>Premium Plus — $279</option>
+            <option>Ultimate Detail — $349</option>
+            <option>Not sure — help me choose</option>
+          </select>
+        </div>
+        <div class="lf-addons">
+          <div class="lf-addons-title">Add-Ons (optional)</div>
+          <div class="lf-addons-grid">
+            <label><input type="checkbox" name="Add-ons" value="Pet Hair Removal (from $30)"> Pet Hair Removal (from $30)</label>
+            <label><input type="checkbox" name="Add-ons" value="Seat &amp; Carpet Shampoo (from $50)"> Seat &amp; Carpet Shampoo (from $50)</label>
+            <label><input type="checkbox" name="Add-ons" value="Engine Bay Cleaning (from $40)"> Engine Bay Cleaning (from $40)</label>
+            <label><input type="checkbox" name="Add-ons" value="Headlight Restoration (from $60)"> Headlight Restoration (from $60)</label>
+            <label><input type="checkbox" name="Add-ons" value="Paint Decontamination (from $50)"> Paint Decontamination (from $50)</label>
+            <label><input type="checkbox" name="Add-ons" value="Spray Wax &amp; Sealant (from $30)"> Spray Wax &amp; Sealant (from $30)</label>
+            <label><input type="checkbox" name="Add-ons" value="Stain Treatment (from $40)"> Stain Treatment (from $40)</label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
 <footer><div class="container"><div class="footer-grid">
 <div>
 <div class="footer-logo"><img src="https://yourmobiledetailers.com/images/logo.webp" alt="Your Mobile Detailers"></div>
@@ -616,5 +548,42 @@ s0.parentNode.insertBefore(s1,s0);
 })();
 </script>
 <!--End of Tawk.to Script-->
+<script>
+async function submitLeadForm(event) {
+  event.preventDefault();
+  const form = event.target;
+  const button = form.querySelector('button[type="submit"]');
+  button.disabled = true;
+  button.textContent = "Sending...";
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { "Accept": "application/json" }
+    });
+    if (response.ok) {
+      form.innerHTML = `
+        <div style="background:#0A1E3C;border-radius:10px;text-align:center;padding:26px 16px;">
+          <div style="font-size:42px;margin-bottom:12px;color:#F59E0B;">&#10003;</div>
+          <h3 style="color:#fff;font-size:26px;margin:0 0 10px;font-family:Oswald,Arial,sans-serif;text-transform:uppercase;letter-spacing:.5px;">Thank You!</h3>
+          <p style="color:#c6d3e0;line-height:1.6;margin-bottom:24px;">Your request has been received. We'll get back to you shortly.</p>
+          <p style="color:#fff;font-weight:700;margin-bottom:14px;">Need quick assistance?</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://wa.me/13238804067" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;border-radius:6px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;">WhatsApp Us</a>
+            <a href="sms:+13238804067" style="display:inline-block;padding:12px 18px;border-radius:6px;background:#F59E0B;color:#0A1E3C;text-decoration:none;font-weight:700;">Text Us</a>
+          </div>
+        </div>`;
+    } else {
+      button.disabled = false;
+      button.textContent = "Get My Free Quote \u2192";
+      alert("Something went wrong. Please try again.");
+    }
+  } catch (error) {
+    button.disabled = false;
+    button.textContent = "Get My Free Quote \u2192";
+    alert("Something went wrong. Please try again.");
+  }
+}
+</script>
 </body>
 </html>

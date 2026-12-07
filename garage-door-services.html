@@ -214,39 +214,45 @@ footer .f-phone:hover{color:var(--gold2)}
  .topbar .container{justify-content:center;text-align:center}
  section{padding:54px 0}
 }
-.legacy-dark {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif; background:#040b13; color:#dbe6f0; line-height:1.6}
-.legacy-dark h1, .legacy-dark h2, .legacy-dark h3, .legacy-dark h4 {text-transform:none; letter-spacing:normal; font-family:inherit}
-.legacy-dark * {margin:0;padding:0;box-sizing:border-box}
-.legacy-dark a {text-decoration:none}
-.legacy-dark .hero {max-width:1100px;margin:0 auto;padding:60px 20px 40px;text-align:center}
-.legacy-dark .badge {display:inline-block;background:#F59E0B;color:#451A03;font-size:11px;font-weight:900;letter-spacing:2px;border-radius:20px;padding:5px 12px;margin-bottom:16px}
-.legacy-dark .hero h1 {color:#fff;font-size:44px;line-height:1.15;margin-bottom:14px}
-.legacy-dark .hero h1 span {color:#FFC24B}
-.legacy-dark .hero p {color:#9fb4c6;font-size:18px;max-width:640px;margin:0 auto}
-.legacy-dark .cta {display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
-.legacy-dark .cta a {padding:14px 26px;border-radius:12px;font-weight:800;font-size:15px}
-.legacy-dark .cta .call {background:#F59E0B;color:#451A03}
-.legacy-dark .cta .quote {background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25)}
-.legacy-dark .sec {max-width:1100px;margin:0 auto;padding:30px 20px}
-.legacy-dark .sec h2 {color:#fff;font-size:26px;margin-bottom:18px}
-.legacy-dark .bullets {display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.legacy-dark .bullets div {background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px 20px;font-size:15px}
-.legacy-dark .bullets div:before {content:"✓  ";color:#56bcff;font-weight:900}
-.legacy-dark .areas {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.legacy-dark .ag {background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:16px 18px}
-.legacy-dark .ag h3 {color:#FFC24B;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:4px}
-.legacy-dark .ag p {color:#cbd8e5;font-size:14px}
-.legacy-dark .note {text-align:center;color:#9fb4c6;padding:10px 20px 40px}
-.legacy-dark .note strong {color:#FFC24B}
-@media(max-width:700px) {
-.legacy-dark h1, .legacy-dark h2, .legacy-dark h3, .legacy-dark h4 {text-transform:none; letter-spacing:normal; font-family:inherit}
-.legacy-dark .hero h1 {font-size:32px}
-.legacy-dark .bullets, .legacy-dark .areas {grid-template-columns:1fr}
-}
-.legacy-dark .hs-hero-img {max-width:1100px;margin:0 auto;padding:0 20px}
-.legacy-dark .hs-hero-img img {width:100%;height:380px;object-fit:cover;display:block;border-radius:16px}
-.legacy-dark .hs-gallery {max-width:1100px;margin:16px auto 0;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.legacy-dark .hs-gallery img {width:100%;height:230px;object-fit:cover;border-radius:14px;display:block}
+/*LF-CSS-START*/
+.leadform-card{max-width:820px;margin:0 auto;border-top:6px solid var(--gold)}
+.leadform{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.leadform .lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.leadform input,.leadform select{width:100%;border:1.5px solid var(--line);border-radius:6px;padding:12px 13px;font:inherit;font-size:16px;background:#fbfcfe;color:var(--ink)}
+.leadform input:focus,.leadform select:focus{outline:none;border-color:var(--gold)}
+.lf-btn{margin-top:4px;width:100%;justify-content:center;cursor:pointer}
+.leadform .lf-addons{margin-top:2px}
+.leadform .lf-addons-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--navy);font-family:'Oswald',sans-serif;margin-bottom:8px}
+.leadform .lf-addons-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.leadform .lf-addons-grid label{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.leadform .lf-addons-grid input[type="checkbox"]{width:17px;height:17px;flex:none;padding:0;accent-color:var(--gold)}
+@media(max-width:760px){.leadform .lf-grid{grid-template-columns:1fr}.leadform .lf-addons-grid{grid-template-columns:1fr}}
+/*LF-CSS-END*/
+/* CITY/HS-V2 additions (tokens copied from v2/index.html + generated service pages) */
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px;box-shadow:0 8px 24px rgba(10,30,60,.06)}
+.content h2{font-size:clamp(25px,3.4vw,36px);margin-bottom:14px}
+.content h2 span{color:var(--gold)}
+p.body{color:var(--muted);max-width:820px;margin-bottom:16px;font-size:17px}
+.page-hero h1 span{color:var(--gold2)}
+.intro2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.intro2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(10,30,60,.10)}
+.intro2 h2{font-size:clamp(28px,3.6vw,38px);margin:10px 0 16px}
+.intro2 p{color:var(--muted);margin-bottom:14px}
+.svc-card .service-number{font-family:'Oswald',sans-serif;color:var(--gold);font-weight:700;letter-spacing:1px;font-size:13px}
+.pkg-grid.pkg3{grid-template-columns:repeat(3,1fr)}
+.check-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;max-width:860px;margin:0 auto}
+.addon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.addon-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 18px;box-shadow:0 8px 24px rgba(10,30,60,.06)}
+.addon-card strong{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.5px;font-size:16px;color:var(--navy);margin-bottom:4px}
+.addon-card span{color:var(--gold);font-weight:700}
+.gallery2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gallery2 img{width:100%;height:230px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.hs-photo{width:100%;height:380px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.faq-item a{color:var(--navy);font-weight:700;text-decoration:underline}
+.pkg-note{color:var(--muted);font-size:15px;margin-top:18px}
+.pkg-note a{color:var(--navy);font-weight:700;text-decoration:underline}
+@media(max-width:1020px){.pkg-grid.pkg3{grid-template-columns:repeat(2,1fr)}.addon-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.intro2{grid-template-columns:1fr}.check-cols{grid-template-columns:1fr}.addon-grid{grid-template-columns:1fr}.gallery2{grid-template-columns:1fr}.pkg-grid.pkg3{grid-template-columns:1fr}.hs-photo{height:240px}}
 </style>
 </head>
 <body>
@@ -260,16 +266,135 @@ footer .f-phone:hover{color:var(--gold2)}
 <nav class="navbar"><div class="container">
 <a class="nav-logo" href="https://yourmobiledetailers.com/"><img src="https://yourmobiledetailers.com/images/logo.webp" alt="Your Mobile Detailers"></a>
 <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
-<ul class="nav-links" id="navLinks"><li><a href="https://yourmobiledetailers.com/">Home</a></li><li><a href="https://yourmobiledetailers.com/services.html">Services</a></li><li><a href="https://yourmobiledetailers.com/pricing.html">Pricing</a></li><li><a href="https://yourmobiledetailers.com/areas.html">Areas We Serve</a></li><li><a href="https://yourmobiledetailers.com/about.html">About Us</a></li><li><a href="https://yourmobiledetailers.com/#reviews">Reviews</a></li><li><a href="https://yourmobiledetailers.com/contact.html">Contact</a></li><li><a class="nav-book" href="https://yourmobiledetailers.com/#book">Book Now</a></li></ul>
+<ul class="nav-links" id="navLinks"><li><a href="https://yourmobiledetailers.com/">Home</a></li><li><a href="https://yourmobiledetailers.com/services.html">Services</a></li><li><a href="https://yourmobiledetailers.com/pricing.html">Pricing</a></li><li><a href="https://yourmobiledetailers.com/areas.html">Areas We Serve</a></li><li><a href="https://yourmobiledetailers.com/about.html">About Us</a></li><li><a href="https://yourmobiledetailers.com/#reviews">Reviews</a></li><li><a href="https://yourmobiledetailers.com/contact.html">Contact</a></li><li><a class="nav-book" href="#book">Book Now</a></li></ul>
 </div></nav>
 <script>document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open');});</script>
-<div class="legacy-dark"><div class="hs-gallery"><img src="img-garage-door-2.jpg" alt="Garage door service" loading="lazy"><img src="img-garage-door-3.jpg" alt="Garage door opener installation" loading="lazy"></div>
-<div class="hero"><div class="badge">NEW SERVICE &nbsp;•&nbsp; AVAILABLE NOW</div><h1>Garage Door<br><span>Services</span></h1><p>Doors that open smooth, every time. Our experienced technicians service and repair your garage door, so it opens and closes the way it should &mdash; every single time.</p><div class="cta"><a class="call" href="tel:+13238804067">Call (323) 880-4067</a><a class="quote" href="index.html#book">Get a Free Quote &rarr;</a></div></div>
-<div class="hs-hero-img"><img src="img-garage-door.jpg" alt="Garage door service"></div>
-<div class="sec"><h2>Why choose us</h2><div class="bullets"><div><strong style="color:#fff">Tune-Up — $149</strong> &mdash; Lubrication, adjustment and safety test.</div><div><strong style="color:#fff">Repair — $299</strong> &mdash; Springs, cables, rollers and track repair.</div><div><strong style="color:#fff">Opener + Full Service — $499</strong> &mdash; Opener repair or replacement + full service.</div></div><div>Service and repair by experienced technicians</div><div>Fast response, we come to you</div><div>Any day, any time, 7 days a week</div></div></div>
-<div class="sec"><h2>Garage Door Service Packages</h2><div class="bullets"><div><strong style="color:#fff">Basic Service</strong> &mdash; Door service and tune-up.</div><div><strong style="color:#fff">Standard</strong> &mdash; Service, adjustments and lubrication.</div><div><strong style="color:#fff">Complete</strong> &mdash; Full service and repair.</div></div><p style="color:#9fb4c6;font-size:14px;margin-top:16px">Starting prices. Final quote depends on your home and job. Call <a href="tel:+13238804067" style="color:#FFC24B;font-weight:800">(323) 880-4067</a> or <a href="index.html#book" style="color:#56bcff;font-weight:800">get a free quote</a>.</p></div>
-<div class="sec"><h2>Working areas</h2><div class="areas"><div class="ag"><h3>Texas</h3><p>Dallas, Houston, San Antonio, Austin</p></div><div class="ag"><h3>Florida</h3><p>Tampa, Orlando, Miami, Jacksonville</p></div><div class="ag"><h3>New York</h3><p>New York City, Brooklyn, Queens, Long Island</p></div><div class="ag"><h3>New Jersey</h3><p>Statewide Coverage</p></div><div class="ag"><h3>Pennsylvania</h3><p>Extensive Regional Coverage</p></div><div class="ag"><h3>Georgia</h3><p>Atlanta</p></div><div class="ag"><h3>Illinois</h3><p>Chicago</p></div><div class="ag"><h3>North Carolina</h3><p>Raleigh, Charlotte</p></div><div class="ag"><h3>Arizona</h3><p>Phoenix</p></div><div class="ag"><h3>Utah</h3><p>Salt Lake City</p></div><div class="ag"><h3>Colorado</h3><p>Denver, Colorado Springs</p></div><div class="ag"><h3>Washington</h3><p>Seattle</p></div><div class="ag"><h3>Missouri</h3><p>Kansas City, St. Louis</p></div><div class="ag"><h3>DC / Maryland / Virginia</h3><p>Metro Area Coverage</p></div><div class="ag"><h3>Nevada</h3><p>Las Vegas</p></div><div class="ag"><h3>Massachusetts</h3><p>Boston</p></div><div class="ag"><h3>Connecticut</h3><p>Statewide Coverage</p></div><div class="ag"><h3>Tennessee</h3><p>Nashville</p></div></div></div>
-<p class="note"><strong>Any day, any time, 7 days a week.</strong><br>Best technicians, we come to you.</p></div>
+<main>
+<div class="page-hero">
+  <div class="container">
+    <div class="sec-kicker">NEW SERVICE &nbsp;•&nbsp; AVAILABLE NOW</div>
+    <h1>Garage Door<br><span>Services</span></h1>
+    <p>Doors that open smooth, every time. Our experienced technicians service and repair your garage door, so it opens and closes the way it should &mdash; every single time.</p>
+    <div class="gold-rule"></div>
+    <div class="hero-ctas" style="margin-top:26px;justify-content:center">
+      <a class="btn btn-gold" href="tel:+13238804067">Call (323) 880-4067</a>
+      <a class="btn btn-outline" href="index.html#book">Get a Free Quote &rarr;</a>
+    </div>
+  </div>
+</div>
+<section style="padding-top:56px;padding-bottom:0">
+  <div class="container">
+    <img class="hs-photo" src="img-garage-door.jpg" alt="Garage door service">
+  </div>
+</section>
+<section style="padding-top:24px;padding-bottom:0">
+  <div class="container">
+    <div class="gallery2">
+      <img src="img-garage-door-2.jpg" alt="Garage door service" loading="lazy">
+      <img src="img-garage-door-3.jpg" alt="Garage door opener installation" loading="lazy">
+    </div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="sec-head left"><h2>Why choose us</h2><div class="gold-rule"></div></div>
+    <div class="check-cols">
+      <ul class="check-list">
+        <li><strong>Tune-Up — $149</strong> &mdash; Lubrication, adjustment and safety test.</li>
+        <li><strong>Repair — $299</strong> &mdash; Springs, cables, rollers and track repair.</li>
+        <li><strong>Opener + Full Service — $499</strong> &mdash; Opener repair or replacement + full service.</li>
+      </ul>
+      <ul class="check-list">
+        <li>Service and repair by experienced technicians</li>
+        <li>Fast response, we come to you</li>
+        <li>Any day, any time, 7 days a week</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="container">
+    <div class="sec-head left"><h2>Garage Door Service Packages</h2><div class="gold-rule"></div></div>
+    <div class="cards3">
+      <div class="svc-card"><div class="bd"><h3>Basic Service</h3><p class="tag">Door service and tune-up.</p></div></div>
+      <div class="svc-card"><div class="bd"><h3>Standard</h3><p class="tag">Service, adjustments and lubrication.</p></div></div>
+      <div class="svc-card"><div class="bd"><h3>Complete</h3><p class="tag">Full service and repair.</p></div></div>
+    </div>
+    <p class="pkg-note">Starting prices. Final quote depends on your home and job. Call <a href="tel:+13238804067">(323) 880-4067</a> or <a href="index.html#book">get a free quote</a>.</p>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="sec-head"><h2>Working areas</h2><div class="gold-rule"></div></div>
+    <div class="contact-cards">
+      <div class="ccard"><h3>Texas</h3><p>Dallas, Houston, San Antonio, Austin</p></div>
+      <div class="ccard"><h3>Florida</h3><p>Tampa, Orlando, Miami, Jacksonville</p></div>
+      <div class="ccard"><h3>New York</h3><p>New York City, Brooklyn, Queens, Long Island</p></div>
+      <div class="ccard"><h3>New Jersey</h3><p>Statewide Coverage</p></div>
+      <div class="ccard"><h3>Pennsylvania</h3><p>Extensive Regional Coverage</p></div>
+      <div class="ccard"><h3>Georgia</h3><p>Atlanta</p></div>
+      <div class="ccard"><h3>Illinois</h3><p>Chicago</p></div>
+      <div class="ccard"><h3>North Carolina</h3><p>Raleigh, Charlotte</p></div>
+      <div class="ccard"><h3>Arizona</h3><p>Phoenix</p></div>
+      <div class="ccard"><h3>Utah</h3><p>Salt Lake City</p></div>
+      <div class="ccard"><h3>Colorado</h3><p>Denver, Colorado Springs</p></div>
+      <div class="ccard"><h3>Washington</h3><p>Seattle</p></div>
+      <div class="ccard"><h3>Missouri</h3><p>Kansas City, St. Louis</p></div>
+      <div class="ccard"><h3>DC / Maryland / Virginia</h3><p>Metro Area Coverage</p></div>
+      <div class="ccard"><h3>Nevada</h3><p>Las Vegas</p></div>
+      <div class="ccard"><h3>Massachusetts</h3><p>Boston</p></div>
+      <div class="ccard"><h3>Connecticut</h3><p>Statewide Coverage</p></div>
+      <div class="ccard"><h3>Tennessee</h3><p>Nashville</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" style="padding:44px 0">
+  <div class="container" style="text-align:center">
+    <p style="font-size:19px"><strong>Any day, any time, 7 days a week.</strong><br>Best technicians, we come to you.</p>
+  </div>
+</section>
+</main>
+<!--LF-FORM-START--><section class="content" id="book" style="padding-top:56px">
+  <div class="container">
+    <div class="card leadform-card">
+      <h2>Book Your <span>Garage Door Services</span></h2>
+      <p class="body">Fill this in and we will call or text you to confirm your slot. No payment now.</p>
+      <form class="leadform" action="https://formspree.io/f/mkjnkywz" method="POST" onsubmit="submitLeadForm(event)">
+        <input type="hidden" name="subject" value="New Lead - Home Services - Garage Door Services">
+        <input type="hidden" name="service" value="Garage Door Services">
+        <input type="hidden" name="area" value="Home Services">
+        <div class="lf-grid">
+          <input type="text" name="name" placeholder="Your Name *" required>
+          <input type="tel" name="phone" placeholder="Phone Number *" required>
+          <input type="text" name="vehicle" placeholder="Your Car (Year, Make, Model)">
+          <input type="text" name="location" placeholder="City / ZIP Code">
+          <input type="text" name="preferred_time" placeholder="Preferred Day &amp; Time">
+          <select name="Package">
+            <option value="">Select a package…</option>
+            <option>Essential Detail — $179</option>
+            <option>Premium Detail — $229 (Most Popular)</option>
+            <option>Premium Plus — $279</option>
+            <option>Ultimate Detail — $349</option>
+            <option>Not sure — help me choose</option>
+          </select>
+        </div>
+        <div class="lf-addons">
+          <div class="lf-addons-title">Add-Ons (optional)</div>
+          <div class="lf-addons-grid">
+            <label><input type="checkbox" name="Add-ons" value="Pet Hair Removal (from $30)"> Pet Hair Removal (from $30)</label>
+            <label><input type="checkbox" name="Add-ons" value="Seat &amp; Carpet Shampoo (from $50)"> Seat &amp; Carpet Shampoo (from $50)</label>
+            <label><input type="checkbox" name="Add-ons" value="Engine Bay Cleaning (from $40)"> Engine Bay Cleaning (from $40)</label>
+            <label><input type="checkbox" name="Add-ons" value="Headlight Restoration (from $60)"> Headlight Restoration (from $60)</label>
+            <label><input type="checkbox" name="Add-ons" value="Paint Decontamination (from $50)"> Paint Decontamination (from $50)</label>
+            <label><input type="checkbox" name="Add-ons" value="Spray Wax &amp; Sealant (from $30)"> Spray Wax &amp; Sealant (from $30)</label>
+            <label><input type="checkbox" name="Add-ons" value="Stain Treatment (from $40)"> Stain Treatment (from $40)</label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold lf-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section><!--LF-FORM-END-->
 <footer><div class="container"><div class="footer-grid">
 <div>
 <div class="footer-logo"><img src="https://yourmobiledetailers.com/images/logo.webp" alt="Your Mobile Detailers"></div>
@@ -319,5 +444,42 @@ s0.parentNode.insertBefore(s1,s0);
 })();
 </script>
 <!--End of Tawk.to Script-->
+<script>
+async function submitLeadForm(event) {
+  event.preventDefault();
+  const form = event.target;
+  const button = form.querySelector('button[type="submit"]');
+  button.disabled = true;
+  button.textContent = "Sending...";
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { "Accept": "application/json" }
+    });
+    if (response.ok) {
+      form.innerHTML = `
+        <div style="background:#0A1E3C;border-radius:10px;text-align:center;padding:26px 16px;">
+          <div style="font-size:42px;margin-bottom:12px;color:#F59E0B;">&#10003;</div>
+          <h3 style="color:#fff;font-size:26px;margin:0 0 10px;font-family:Oswald,Arial,sans-serif;text-transform:uppercase;letter-spacing:.5px;">Thank You!</h3>
+          <p style="color:#c6d3e0;line-height:1.6;margin-bottom:24px;">Your request has been received. We'll get back to you shortly.</p>
+          <p style="color:#fff;font-weight:700;margin-bottom:14px;">Need quick assistance?</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://wa.me/13238804067" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;border-radius:6px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;">WhatsApp Us</a>
+            <a href="sms:+13238804067" style="display:inline-block;padding:12px 18px;border-radius:6px;background:#F59E0B;color:#0A1E3C;text-decoration:none;font-weight:700;">Text Us</a>
+          </div>
+        </div>`;
+    } else {
+      button.disabled = false;
+      button.textContent = "Get My Free Quote \u2192";
+      alert("Something went wrong. Please try again.");
+    }
+  } catch (error) {
+    button.disabled = false;
+    button.textContent = "Get My Free Quote \u2192";
+    alert("Something went wrong. Please try again.");
+  }
+}
+</script>
 </body>
 </html>
